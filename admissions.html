@@ -2,55 +2,27 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admissions | BVG Murbad</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@600&display=swap" rel="stylesheet">
-    <style>
-        body { font-family: 'Inter', sans-serif; background-color: #fdfaf6; }
-        .faq-step { border-left: 4px solid #F59E0B; background: white; padding: 1.5rem; border-radius: 0.75rem; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
-    </style>
 </head>
-<body>
-    <header class="bg-white shadow-md p-4 flex justify-between items-center">
-        <span class="font-bold text-xl">BVG Murbad</span>
-        <a href="/" class="text-teal-600 font-medium">Back to Home</a>
-    </header>
-
-    <main class="py-16 container mx-auto px-6">
-        <div class="text-center mb-16">
-            <h1 class="text-4xl font-bold mb-4">Admissions Process</h1>
-            <p class="text-gray-600 max-w-2xl mx-auto">Ensuring student and family alignment with Gurukul values.</p>
-        </div>
-
-        <div class="grid lg:grid-cols-2 gap-12">
-            <div class="space-y-6">
-                <h2 class="text-2xl font-bold mb-6 text-teal-800">The 7-Step Journey</h2>
-                <div id="steps-container" class="space-y-4"></div>
+<body class="bg-[#fdfaf6] p-6">
+    <div class="max-w-2xl mx-auto">
+        <h1 class="text-3xl font-bold text-center mb-10">Admissions FAQ</h1>
+        <div class="space-y-6">
+            <div class="bg-white p-6 rounded-xl shadow border-l-4 border-teal-600">
+                <h3 class="font-bold text-teal-800">What is the required age for admission?</h3>
+                <p class="text-gray-600 mt-2">We accept students who have completed their **5th Standard** (approx. 10-11 years old).</p>
             </div>
-
-            <div class="bg-white p-8 rounded-2xl shadow-xl border-t-4 border-teal-600 h-fit">
-                <h2 class="text-2xl font-bold mb-6">Inquiry Form</h2>
-                <form class="space-y-4">
-                    <input type="text" placeholder="Guardian Name" class="w-full p-3 border rounded-lg">
-                    <input type="tel" placeholder="Phone Number" class="w-full p-3 border rounded-lg">
-                    <textarea placeholder="Your Message" class="w-full p-3 border rounded-lg h-32"></textarea>
-                    <button class="w-full bg-teal-600 text-white font-bold py-3 rounded-lg">Submit Request</button>
-                </form>
+            <div class="bg-white p-6 rounded-xl shadow border-l-4 border-teal-600">
+                <h3 class="font-bold text-teal-800">How do we apply?</h3>
+                <p class="text-gray-600 mt-2">The process involves an inquiry, a meeting, and a **7-day trial period** to ensure the student is comfortable with the lifestyle.</p>
             </div>
         </div>
-    </main>
-
-    <script>
-        fetch('/_data/content.json').then(res => res.json()).then(data => {
-            const container = document.getElementById('steps-container');
-            container.innerHTML = data.admissions.faq_items.map((item, i) => `
-                <div class="faq-step">
-                    <h3 class="font-bold text-teal-700 mb-1">Step ${i+1}: ${item.question.split('. ')[1] || item.question}</h3>
-                    <p class="text-gray-600 text-sm">${item.answer}</p>
-                </div>
-            `).join('');
-        });
-    </script>
+        <div class="mt-12 bg-white p-8 rounded-xl shadow-lg border-t-4 border-amber-500 text-center">
+            <h2 class="text-xl font-bold mb-4">Inquiry Form</h2>
+            <p class="text-sm text-gray-500 mb-6">Contact us at +91 9920071703 to start the process.</p>
+            <a href="https://wa.me/919920071703" class="bg-green-600 text-white px-6 py-3 rounded-full font-bold">WhatsApp Us</a>
+        </div>
+    </div>
 </body>
 </html>
