@@ -11,7 +11,7 @@
         body { font-family: 'Inter', sans-serif; background-color: #fdfaf6; color: #374151; }
         h1, h2, h3, h4 { font-family: 'Lora', serif; }
         .project-card { transition: all 0.3s ease; }
-        .project-card:hover { transform: translateY(-8px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); }
+        .project-card:hover { transform: translateY(-8px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); }
     </style>
 </head>
 <body class="antialiased">
@@ -54,11 +54,7 @@
         <section class="py-20 bg-gray-50">
             <div class="container mx-auto px-6">
                 <div id="projects-container" class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
-                    <div class="col-span-full text-center text-gray-500 py-10">
-                        <i data-lucide="loader" class="w-10 h-10 animate-spin mx-auto mb-4 text-teal-500"></i>
-                        <p>Loading projects from our database...</p>
                     </div>
-                </div>
             </div>
         </section>
     </main>
@@ -100,53 +96,42 @@
     </footer>
 
     <script>
-        // Mobile Menu Logic
         document.getElementById('mobile-menu-btn').addEventListener('click', function() {
             const nav = document.getElementById('mobile-nav');
             nav.classList.toggle('hidden');
             nav.classList.toggle('flex');
         });
 
-        // Fetch Data
-        fetch('/_data/content.json')
-            .then(res => res.json())
-            .then(data => {
-                // Populate Projects
-                const container = document.getElementById('projects-container');
-                container.innerHTML = ''; 
-                
-                data.projects.items.forEach((p, index) => {
-                    container.innerHTML += `
-                        <div class="project-card bg-white rounded-2xl shadow-lg border-t-4 border-amber-500 overflow-hidden flex flex-col h-full">
-                            <div class="relative h-56 w-full">
-                                <img src="${p.img}" alt="${p.title}" class="w-full h-full object-cover">
-                                <div class="absolute top-4 left-4 bg-teal-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">Project ${index + 1}</div>
-                            </div>
-                            <div class="p-8 flex flex-col flex-grow">
-                                <h3 class="text-2xl font-bold text-gray-900 mb-3">${p.title}</h3>
-                                <p class="text-gray-600 text-sm leading-relaxed mb-8 flex-grow">${p.desc}</p>
-                                <a href="/donate.html" class="block w-full text-center bg-teal-50 text-teal-700 hover:bg-teal-600 hover:text-white font-bold py-3 rounded-lg transition duration-300">
-                                    Support This Seva
-                                </a>
-                            </div>
+        fetch('/_data/content.json').then(res => res.json()).then(data => {
+            const container = document.getElementById('projects-container');
+            container.innerHTML = ''; 
+            
+            data.projects.projects.forEach(p => {
+                container.innerHTML += `
+                    <div class="project-card bg-white rounded-2xl shadow-lg border-t-4 border-amber-500 overflow-hidden flex flex-col h-full">
+                        <div class="h-56 w-full">
+                            <img src="${p.image}" alt="${p.title}" class="w-full h-full object-cover bg-gray-200">
                         </div>
-                    `;
-                });
-
-                // Footer Data
-                document.getElementById('f-addr').innerText = data.global.footer_address;
-                document.getElementById('f-phone').innerText = data.global.contact_phone;
-                document.getElementById('f-fb').href = data.global.facebook_link;
-                document.getElementById('f-ig').href = data.global.instagram_link;
-                document.getElementById('f-yt').href = data.global.youtube_link;
-                
-                lucide.createIcons();
-            })
-            .catch(err => {
-                document.getElementById('projects-container').innerHTML = 
-                    `<p class="col-span-full text-center text-red-500 font-bold p-10 bg-red-50 rounded-xl">Error loading projects. Please ensure your content.json is correctly formatted.</p>`;
-                console.error("Error loading JSON:", err);
+                        <div class="p-8 flex flex-col flex-grow">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-3">${p.title}</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-8 flex-grow">${p.description}</p>
+                            <a href="/donate.html" class="block w-full text-center bg-teal-50 text-teal-700 hover:bg-teal-600 hover:text-white font-bold py-3 rounded-lg transition duration-300">
+                                Support This Seva
+                            </a>
+                        </div>
+                    </div>
+                `;
             });
+
+            document.getElementById('f-addr').innerText = data.global.footer_address;
+            document.getElementById('f-phone').innerText = data.global.contact_phone;
+            document.getElementById('f-fb').href = data.global.facebook_link;
+            document.getElementById('f-ig').href = data.global.instagram_link;
+            document.getElementById('f-yt').href = data.global.youtube_link;
+            lucide.createIcons();
+        }).catch(err => {
+            console.error(err);
+        });
     </script>
 </body>
 </html>
