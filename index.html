@@ -1,85 +1,143 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BVG Murbad | Home</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Lora:wght@600&display=swap" rel="stylesheet">
     <style>
-        body { font-family: 'Inter', sans-serif; background-color: #fdfaf6; }
-        h1, h2, h3 { font-family: 'Lora', serif; }
-        .hero { background-size: cover; background-position: center; background-attachment: fixed; }
+        body { font-family: 'Inter', sans-serif; background-color: #fdfaf6; color: #374151; }
+        h1, h2, h3, h4 { font-family: 'Lora', serif; }
+        .hero-section { background-size: cover; background-position: center; background-attachment: fixed; }
+        .seva-highlight:hover { transform: translateY(-5px); transition: 0.3s; box-shadow: 0 10px 15px rgba(0,0,0,0.1); }
     </style>
 </head>
-<body>
-    <header class="bg-white/90 sticky top-0 z-50 shadow-sm">
+<body class="antialiased">
+
+    <header class="bg-white/95 backdrop-blur-lg sticky top-0 z-50 shadow-sm border-b border-gray-100">
         <div class="container mx-auto px-6 py-4 flex justify-between items-center">
             <div class="flex items-center space-x-3">
-                <img src="/images/logo.png" class="h-10 w-10 rounded-full">
-                <span class="font-bold text-xl">BVG Murbad</span>
+                <img src="/images/logo.png" alt="BVG Logo" class="h-10 w-10 md:h-12 md:w-12 rounded-full border border-teal-100">
+                <a href="/" class="text-lg md:text-xl font-bold text-gray-800 tracking-tight font-serif">BVG Murbad</a>
             </div>
-            <nav class="hidden md:flex space-x-6 font-semibold text-sm">
-                <a href="/">Home</a><a href="/about.html">About Us</a><a href="/academics.html">Academics</a><a href="/projects.html">Projects</a><a href="/admissions.html">Admissions</a>
-                <a href="/donate.html" class="bg-amber-500 text-white px-4 py-2 rounded-full">Donate</a>
+            <nav class="hidden md:flex items-center space-x-6 lg:space-x-8 text-sm font-semibold text-gray-700">
+                <a href="/" class="text-teal-600 border-b-2 border-teal-600 pb-1">Home</a>
+                <a href="/about.html" class="hover:text-teal-600 transition">About Us</a>
+                <a href="/academics.html" class="hover:text-teal-600 transition">Academics</a>
+                <a href="/projects.html" class="hover:text-teal-600 transition">Projects</a>
+                <a href="/admissions.html" class="hover:text-teal-600 transition">Admissions</a>
+                <a href="/donate.html" class="bg-amber-500 hover:bg-amber-600 text-white py-2 px-5 rounded-full shadow-md transition">Donate</a>
             </nav>
+            <button id="mobile-menu-btn" class="md:hidden text-gray-700 hover:text-teal-600"><i data-lucide="menu"></i></button>
+        </div>
+        <div id="mobile-nav" class="hidden bg-white border-t md:hidden flex-col p-4 space-y-4 font-medium text-gray-700 shadow-lg absolute w-full left-0">
+            <a href="/" class="text-teal-600 block">Home</a>
+            <a href="/about.html" class="hover:text-teal-600 block">About Us</a>
+            <a href="/academics.html" class="hover:text-teal-600 block">Academics</a>
+            <a href="/projects.html" class="hover:text-teal-600 block">Projects</a>
+            <a href="/admissions.html" class="hover:text-teal-600 block">Admissions</a>
+            <a href="/donate.html" class="text-amber-600 font-bold block">Donate</a>
         </div>
     </header>
 
     <main>
-        <section id="hero" class="hero text-white py-32 text-center" style="background-image: url('/images/1000075158.jpg'); background-color: rgba(0,0,0,0.5); background-blend-mode: overlay;">
-            <div class="container mx-auto px-6">
-                <h1 id="hero-h" class="text-4xl md:text-6xl font-bold mb-4">Loading...</h1>
-                <p id="hero-s" class="text-xl mb-8"></p>
-                <a href="/admissions.html" class="bg-amber-500 text-gray-900 font-bold py-3 px-8 rounded-full">Apply Now</a>
-            </div>
-        </section>
-
-        <section class="py-20 bg-white">
-            <div class="container mx-auto px-6 flex flex-col md:flex-row gap-12 items-center">
-                <div class="md:w-1/2">
-                    <h2 class="text-3xl font-bold mb-6">Nurturing the Soul</h2>
-                    <p class="text-gray-700 leading-relaxed mb-6 italic">"The Gurukula is the foundation of a healthy society." - Srila Prabhupada</p>
-                    <p class="text-gray-600 mb-6">At BVG Murbad, we don't just teach subjects; we cultivate character. Our mission is to provide an environment where students grow in harmony with nature and Krishna...</p>
-                    <a href="/about.html" class="text-teal-600 font-bold border-b-2 border-teal-600">Our Full Story &rarr;</a>
+        <section id="hero-bg" class="hero-section text-white py-32 md:py-48 relative overflow-hidden text-center">
+            <div class="absolute inset-0 bg-black/50 bg-blend-overlay"></div>
+            <div class="container mx-auto px-6 relative z-10">
+                <h1 id="hero-headline" class="text-4xl md:text-6xl font-bold mb-4 font-serif leading-tight">Loading...</h1>
+                <p id="hero-subheadline" class="text-xl md:text-2xl font-light max-w-4xl mx-auto mb-10"></p>
+                <div class="flex flex-col md:flex-row justify-center gap-4">
+                    <a href="/admissions.html" class="bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold py-3 px-8 rounded-full shadow-xl text-lg transition">Admissions Inquiry</a>
+                    <a href="/donate.html" class="bg-white/20 backdrop-blur-sm border border-white hover:bg-white hover:text-teal-800 text-white font-bold py-3 px-8 rounded-full shadow-xl text-lg transition">Support Our Seva</a>
                 </div>
-                <div class="md:w-1/2"><img src="/images/iskcon-murbad-village.jpg" class="rounded-2xl shadow-xl"></div>
             </div>
         </section>
 
-        <section class="py-16 bg-gray-50">
+        <section class="py-24 bg-white">
+            <div class="container mx-auto px-6 flex flex-col md:flex-row items-center gap-16">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 text-gray-800 font-serif">A Vision for Global Transformation</h2>
+                    <p id="h-story" class="text-gray-600 leading-relaxed mb-8 text-lg"></p>
+                    <a href="/about.html" class="inline-block text-teal-600 font-bold border-b-2 border-teal-600 pb-1 hover:text-teal-700 transition">Read Our Full Story &rarr;</a>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="/images/iskcon-murbad-village.jpg" class="rounded-3xl shadow-2xl object-cover w-full h-[400px]">
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-gray-50 border-y border-gray-200">
             <div class="container mx-auto px-6">
-                <h2 class="text-3xl font-bold text-center mb-10">Glimpses of Gurukula</h2>
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800 font-serif">Glimpses of Gurukula</h2>
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-                    <img src="/images/gallery1.jpg" class="h-40 w-full object-cover rounded-lg">
-                    <img src="/images/gallery2.jpg" class="h-40 w-full object-cover rounded-lg">
-                    <img src="/images/gallery3.jpg" class="h-40 w-full object-cover rounded-lg">
-                    <img src="/images/gallery4.jpg" class="h-40 w-full object-cover rounded-lg">
+                    <img src="/images/1000075158.jpg" class="h-48 md:h-64 w-full object-cover rounded-2xl shadow-md hover:opacity-90 transition">
+                    <img src="/images/gaushala-cows.jpg" class="h-48 md:h-64 w-full object-cover rounded-2xl shadow-md hover:opacity-90 transition">
+                    <img src="/images/yagya-ceremony.jpg" class="h-48 md:h-64 w-full object-cover rounded-2xl shadow-md hover:opacity-90 transition">
+                    <img src="/images/vegetable-farm.jpg" class="h-48 md:h-64 w-full object-cover rounded-2xl shadow-md hover:opacity-90 transition">
                 </div>
             </div>
         </section>
     </main>
 
-    <footer class="bg-gray-900 text-white py-12 text-center">
-        <div class="flex justify-center space-x-6 mb-6">
-            <a id="fb" href="#"><i data-lucide="facebook"></i></a>
-            <a id="ig" href="#"><i data-lucide="instagram"></i></a>
-            <a id="yt" href="#"><i data-lucide="youtube"></i></a>
+    <footer class="bg-gray-900 text-white pt-16 pb-8 border-t-4 border-amber-500">
+        <div class="container mx-auto px-6 grid md:grid-cols-3 gap-12 border-b border-gray-800 pb-10">
+            <div>
+                <div class="flex items-center space-x-3 mb-6">
+                    <img src="/images/logo.png" class="h-10 w-10 rounded-full bg-white p-0.5">
+                    <h3 class="text-amber-400 font-bold text-xl font-serif tracking-wide">BVG Murbad</h3>
+                </div>
+                <p id="f-addr" class="text-gray-400 text-sm leading-relaxed mb-6"></p>
+                <div class="flex space-x-4">
+                    <a id="f-fb" href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                    <a id="f-ig" href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                    <a id="f-yt" href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><i data-lucide="youtube" class="w-5 h-5"></i></a>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-lg mb-6 font-serif">Quick Links</h3>
+                <div class="grid grid-cols-2 gap-4 text-sm text-gray-400">
+                    <a href="/" class="hover:text-amber-400 transition">Home</a>
+                    <a href="/about.html" class="hover:text-amber-400 transition">Our Story</a>
+                    <a href="/academics.html" class="hover:text-amber-400 transition">Curriculum</a>
+                    <a href="/projects.html" class="hover:text-amber-400 transition">Projects & Seva</a>
+                    <a href="/admissions.html" class="hover:text-amber-400 transition">Admissions</a>
+                    <a href="/donate.html" class="hover:text-amber-400 transition">Support Us</a>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-lg mb-6 font-serif">Contact Us</h3>
+                <div class="flex items-start space-x-3 text-gray-400 text-sm mb-4">
+                    <i data-lucide="phone" class="w-5 h-5 text-teal-500 mt-0.5"></i>
+                    <p id="f-phone"></p>
+                </div>
+            </div>
         </div>
-        <p id="addr" class="text-gray-400 text-sm px-6"></p>
+        <p class="text-center text-gray-500 text-xs mt-8">&copy; 2026 Bhaktivedanta Vidyabhavan Gurukula. All Rights Reserved.</p>
     </footer>
 
     <script>
-        fetch('/_data/content.json').then(res => res.json()).then(data => {
-            document.getElementById('hero-h').innerText = data.homepage.hero_headline;
-            document.getElementById('hero-s').innerText = data.homepage.hero_subheadline;
-            document.getElementById('addr').innerText = data.global.footer_address;
-            document.getElementById('fb').href = data.global.facebook_link;
-            document.getElementById('ig').href = data.global.instagram_link;
-            document.getElementById('yt').href = data.global.youtube_link;
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const nav = document.getElementById('mobile-nav');
+            nav.classList.toggle('hidden');
+            nav.classList.toggle('flex');
         });
-        lucide.createIcons();
+
+        fetch('/_data/content.json').then(res => res.json()).then(data => {
+            document.getElementById('hero-headline').innerText = data.homepage.hero_headline;
+            document.getElementById('hero-subheadline').innerText = data.homepage.hero_subheadline;
+            document.getElementById('hero-bg').style.backgroundImage = `url('${data.homepage.hero_image}')`;
+            document.getElementById('h-story').innerText = data.about.full_story;
+            
+            // Footer
+            document.getElementById('f-addr').innerText = data.global.footer_address;
+            document.getElementById('f-phone').innerText = data.global.contact_phone;
+            document.getElementById('f-fb').href = data.global.facebook_link;
+            document.getElementById('f-ig').href = data.global.instagram_link;
+            document.getElementById('f-yt').href = data.global.youtube_link;
+            lucide.createIcons();
+        });
     </script>
 </body>
 </html>
