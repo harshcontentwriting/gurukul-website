@@ -3,51 +3,151 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Donate | BVG Murbad</title>
+    <title>Donate & Seva | BVG Murbad</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
     <style>
-        body { font-family: 'Inter', sans-serif; background-color: #fdfaf6; }
-        h1, h2 { font-family: 'Lora', serif; }
+        body { font-family: 'Inter', sans-serif; background-color: #fdfaf6; color: #374151; }
+        h1, h2, h3, h4 { font-family: 'Lora', serif; }
     </style>
 </head>
-<body>
-    <header class="bg-white shadow-md p-4">
-        <div class="container mx-auto flex justify-between items-center">
-            <div class="flex items-center space-x-2">
-                <img src="/images/logo.png" class="h-10 w-10 rounded-full">
-                <span class="font-bold text-xl text-gray-800">BVG Murbad</span>
+<body class="antialiased">
+
+    <header class="bg-white/95 backdrop-blur-lg sticky top-0 z-50 shadow-sm border-b border-gray-100">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <img src="/images/logo.png" alt="BVG Logo" class="h-10 w-10 md:h-12 md:w-12 rounded-full border border-teal-100">
+                <a href="/" class="text-lg md:text-xl font-bold text-gray-800 tracking-tight font-serif">BVG Murbad</a>
             </div>
-            <a href="/" class="text-teal-600 font-medium">Back to Home</a>
+            <nav class="hidden md:flex items-center space-x-6 lg:space-x-8 text-sm font-semibold text-gray-700">
+                <a href="/" class="hover:text-teal-600 transition">Home</a>
+                <a href="/about.html" class="hover:text-teal-600 transition">About Us</a>
+                <a href="/academics.html" class="hover:text-teal-600 transition">Academics</a>
+                <a href="/projects.html" class="hover:text-teal-600 transition">Projects</a>
+                <a href="/admissions.html" class="hover:text-teal-600 transition">Admissions</a>
+                <a href="/donate.html" class="bg-amber-500 text-white py-2 px-5 rounded-full shadow-md">Donate</a>
+            </nav>
+            <button id="mobile-menu-btn" class="md:hidden text-gray-700 hover:text-teal-600"><i data-lucide="menu"></i></button>
+        </div>
+        <div id="mobile-nav" class="hidden bg-white border-t md:hidden flex-col p-4 space-y-4 font-medium text-gray-700 shadow-lg absolute w-full left-0">
+            <a href="/" class="hover:text-teal-600 block">Home</a>
+            <a href="/about.html" class="hover:text-teal-600 block">About Us</a>
+            <a href="/academics.html" class="hover:text-teal-600 block">Academics</a>
+            <a href="/projects.html" class="hover:text-teal-600 block">Projects</a>
+            <a href="/admissions.html" class="hover:text-teal-600 block">Admissions</a>
+            <a href="/donate.html" class="text-amber-600 font-bold block">Donate</a>
         </div>
     </header>
 
-    <main class="py-16 container mx-auto px-6 max-w-4xl text-center">
-        <h1 id="donate-title" class="text-4xl font-bold mb-4">Support Our Seva</h1>
-        <p id="donate-subtitle" class="text-gray-600 mb-12"></p>
-
-        <div class="grid md:grid-cols-2 gap-10">
-            <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-amber-500">
-                <h2 class="text-2xl font-bold mb-6">Direct UPI</h2>
-                <img id="upi-qr" src="" class="w-64 h-64 mx-auto border rounded-lg p-2 mb-4 bg-white">
-                <p id="upi-note" class="text-gray-500 text-xs italic"></p>
+    <main class="py-20">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <div class="text-center mb-16">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4 font-serif text-gray-900">Support Our Seva</h1>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Your generous contributions enable us to provide free education, maintain our Gaushala, and nurture the next generation of devotees.</p>
             </div>
-            <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-teal-600 text-left">
-                <h2 class="text-2xl font-bold mb-6 text-center">Bank Transfer</h2>
-                <div id="bank-info" class="text-gray-700 whitespace-pre-line text-sm"></div>
+
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div class="space-y-6">
+                    <h2 class="text-2xl font-bold text-teal-800 mb-6 font-serif">Ways to Contribute</h2>
+                    <div id="seva-options" class="space-y-4">
+                        </div>
+                </div>
+
+                <div class="space-y-8">
+                    <div class="bg-white p-8 rounded-3xl shadow-lg border-t-4 border-teal-600">
+                        <div class="flex items-center mb-4 text-teal-800">
+                            <i data-lucide="building-2" class="w-6 h-6 mr-3"></i>
+                            <h2 class="text-xl font-bold font-serif">Bank Transfer</h2>
+                        </div>
+                        <div class="bg-teal-50 p-6 rounded-xl border border-teal-100 flex flex-col items-center text-center">
+                            <i data-lucide="clock" class="w-10 h-10 text-teal-400 mb-3"></i>
+                            <h3 class="font-bold text-teal-900 text-lg mb-2">Official Account Coming Soon</h3>
+                            <p class="text-teal-700 text-sm">Our official Gurukula Trust bank account setup is currently underway. Stay tuned for updates!</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-3xl shadow-lg border-t-4 border-amber-500 text-center">
+                        <div class="flex justify-center items-center mb-6 text-gray-800">
+                            <i data-lucide="smartphone" class="w-6 h-6 mr-3 text-amber-500"></i>
+                            <h2 class="text-xl font-bold font-serif">Direct UPI Donation</h2>
+                        </div>
+                        <img src="/images/whatsapp-image-2025-06-15-at-12.30.36-pm.jpeg" alt="UPI QR Code" class="w-56 h-56 mx-auto border-4 border-gray-100 rounded-2xl shadow-sm mb-4">
+                        <p class="text-xs text-gray-400 italic bg-gray-50 p-3 rounded-lg inline-block">Note: Currently, direct UPI donations go to the Principal's personal account while trust formation completes.</p>
+                    </div>
+                </div>
             </div>
         </div>
     </main>
 
+    <footer class="bg-gray-900 text-white pt-16 pb-8 border-t-4 border-amber-500">
+        <div class="container mx-auto px-6 grid md:grid-cols-3 gap-12 border-b border-gray-800 pb-10">
+            <div>
+                <div class="flex items-center space-x-3 mb-6">
+                    <img src="/images/logo.png" class="h-10 w-10 rounded-full bg-white p-0.5">
+                    <h3 class="text-amber-400 font-bold text-xl font-serif tracking-wide">BVG Murbad</h3>
+                </div>
+                <p id="f-addr" class="text-gray-400 text-sm leading-relaxed mb-6"></p>
+                <div class="flex space-x-4">
+                    <a id="f-fb" href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                    <a id="f-ig" href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                    <a id="f-yt" href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><i data-lucide="youtube" class="w-5 h-5"></i></a>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-lg mb-6 font-serif">Quick Links</h3>
+                <div class="grid grid-cols-2 gap-4 text-sm text-gray-400">
+                    <a href="/" class="hover:text-amber-400 transition">Home</a>
+                    <a href="/about.html" class="hover:text-amber-400 transition">Our Story</a>
+                    <a href="/academics.html" class="hover:text-amber-400 transition">Curriculum</a>
+                    <a href="/projects.html" class="hover:text-amber-400 transition">Projects & Seva</a>
+                    <a href="/admissions.html" class="hover:text-amber-400 transition">Admissions</a>
+                    <a href="/donate.html" class="hover:text-amber-400 transition">Support Us</a>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-lg mb-6 font-serif">Contact Us</h3>
+                <div class="flex items-start space-x-3 text-gray-400 text-sm mb-4">
+                    <i data-lucide="phone" class="w-5 h-5 text-teal-500 mt-0.5"></i>
+                    <p id="f-phone"></p>
+                </div>
+            </div>
+        </div>
+        <p class="text-center text-gray-500 text-xs mt-8">&copy; 2026 Bhaktivedanta Vidyabhavan Gurukula. All Rights Reserved.</p>
+    </footer>
+
     <script>
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const nav = document.getElementById('mobile-nav');
+            nav.classList.toggle('hidden');
+            nav.classList.toggle('flex');
+        });
+
         fetch('/_data/content.json').then(res => res.json()).then(data => {
-            const d = data.donate;
-            document.getElementById('donate-title').innerText = d.title;
-            document.getElementById('donate-subtitle').innerText = d.subtitle;
-            document.getElementById('upi-qr').src = d.upi_qr_image;
-            document.getElementById('upi-note').innerText = d.upi_note;
-            document.getElementById('bank-info').innerText = d.bank_donation_info;
+            const sevaContainer = document.getElementById('seva-options');
+            data.donate.seva_options.forEach(seva => {
+                sevaContainer.innerHTML += `
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:border-amber-300 transition duration-300">
+                        <div class="flex items-start">
+                            <div class="bg-amber-100 p-2 rounded-lg mr-4 mt-1">
+                                <i data-lucide="heart-handshake" class="w-5 h-5 text-amber-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg text-gray-900 mb-1">${seva.title}</h3>
+                                <p class="text-gray-600 text-sm">${seva.desc}</p>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+
+            // Footer
+            document.getElementById('f-addr').innerText = data.global.footer_address;
+            document.getElementById('f-phone').innerText = data.global.contact_phone;
+            document.getElementById('f-fb').href = data.global.facebook_link;
+            document.getElementById('f-ig').href = data.global.instagram_link;
+            document.getElementById('f-yt').href = data.global.youtube_link;
+            lucide.createIcons();
         });
     </script>
 </body>
