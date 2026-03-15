@@ -14,51 +14,72 @@
   "about": {
     "title": "Our Sacred Mission",
     "subtitle": "Founded on the principles of Simple Living and High Thinking.",
+    "full_story": "Srila Prabhupada often said that the Gurukula is the most important part of our society. He envisioned a generation of leaders who are not just academically brilliant, but spiritually grounded. At BVG Murbad, we are reviving this sacred tradition by providing an environment where students grow in harmony with nature and Krishna. Our mission is to produce 'perfect gentlemen' who can lead society with character, competence, and compassion.",
     "team_members": [
       {
         "name": "HG Sarvabhuta Devi Dasi",
         "photo": "/images/whatsapp-image-2025-06-12-at-10.19.35-am.jpeg",
-        "description": "Principal of BVG Murbad. MSc Environment Science & BEd. 15+ years experience."
+        "description": "Principal of BVG Murbad. With an MSc in Environment Science and BEd, she brings 15+ years of teaching experience and a background in corporate management."
       },
       {
         "name": "HG Rasanath Das",
         "photo": "/images/whatsapp-image-2025-06-12-at-10.19.35-am.jpeg",
-        "description": "Administrator & Spiritual Teacher. Physics graduate with a PG in Finance."
+        "description": "Administrator & Spiritual Teacher. A Physics graduate with a PG in Finance, he serves in investment banking while managing the Gurukula’s administration."
       },
       {
         "name": "Bhakt Prasad Barakade",
         "photo": "/images/img-20250720-wa0003.jpg",
-        "description": "Full-time teacher & District-level wrestler. Oversees physical fitness."
+        "description": "Full-time teacher for Marathi and Hindi. A district-level wrestler pursuing a degree in Sanskrit, he oversees the physical fitness and traditional Indian games."
       },
       {
         "name": "Bhakt Harsh Sharma",
         "photo": "/images/whatsapp-image-2025-06-12-at-10.19.35-am.jpeg",
-        "description": "Former Gurukula Volunteer. Currently pursuing MSc at JMU Würzburg, Germany."
+        "description": "Former Gurukula Volunteer. Currently pursuing an MSc in Management International at JMU Würzburg, Germany."
       }
     ]
   },
+  "lineage": {
+    "prabhupada": "Srila Prabhupada established the Gurukula system to create a healthy society. He wanted students to learn both spiritual science and material skills in a protected environment, learning how to live in harmony with Krishna's creation.",
+    "maharaj": "HH Bhakti Raghava Swami Maharaj has dedicated his life to the Daiva Varṇāśrama mission, establishing rural communities focused on agrarian self-sufficiency and cow protection.",
+    "das_prabhu": "HG Gadadhar Das Prabhu provides direct education and mentorship, guiding students in their daily sadhana, scriptural study, and practical character development."
+  },
   "academics": {
-    "title": "A Balanced Curriculum",
-    "spiritual_text": "Our spiritual foundation includes Mangala Arati, Tulasi Puja, Chanting, and Shloka memorization based on the Brahma Madhva Gaudiya Tradition.",
-    "academic_text": "We follow the State Board Curriculum (MSBOS/NIOS) with regular assessments and spoken English development.",
-    "skills_text": "Students engage in Gauseva, organic farming, traditional Indian games, and leadership training.",
+    "spiritual_text": "Daily Sadhana includes Mangala Arati, Tulasi Puja, Chanting, and Shloka memorization with meanings. We study Bhagavad-gita As It Is, Srimad Bhagavatam, and Ramayana.",
+    "academic_text": "We follow the State Board Curriculum (MSBOS/NIOS) with regular assessments, spoken English development, and guided reading sessions in our library.",
+    "skills_text": "Students engage in Gauseva, organic farming, traditional Indian games like Kho-Kho and Kabaddi, yoga, and leadership training.",
     "daily_schedule": [
       { "time": "4:30 AM", "activity": "Wake Up & Morning Duties" },
-      { "time": "5:00 AM", "activity": "Mangal Arati & Japa" },
-      { "time": "9:00 AM", "activity": "Academic Studies" },
-      { "time": "1:00 PM", "activity": "Prasadam" },
-      { "time": "3:00 PM", "activity": "Practical Skills (Gauseva/Farming)" }
+      { "time": "5:00 AM", "activity": "Mangal Arati & Japa Meditation" },
+      { "time": "7:30 AM", "activity": "Srimad Bhagavatam Class" },
+      { "time": "9:00 AM", "activity": "Academic Studies (MSBOS/NIOS)" },
+      { "time": "1:00 PM", "activity": "Prasadam (Lunch)" },
+      { "time": "3:00 PM", "activity": "Practical Skills (Farming, Cow Care)" },
+      { "time": "6:00 PM", "activity": "Gaura Arati & Evening Study" }
     ]
   },
   "projects": {
     "projects": [
-      { "title": "New Gaushala", "description": "Safe shelter for our cows with proper ventilation.", "image": "/images/gaushala.jpg" },
-      { "title": "Teachers' Quarters", "description": "Dignified living spaces for our mentors.", "image": "/images/teachers.jpg" },
-      { "title": "Yagyashala", "description": "Sacred space for Vedic rituals.", "image": "/images/yagya.jpg" },
-      { "title": "Guest Rooms", "description": "Accommodation for visiting devotees.", "image": "/images/guest.jpg" },
-      { "title": "Temple Hall", "description": "Dedicated space for Deity worship.", "image": "/images/temple.jpg" },
-      { "title": "Vegetable Farm", "description": "Organic farming for self-sufficiency.", "image": "/images/farm.jpg" },
-      { "title": "Library", "description": "Spiritual and academic resource center.", "image": "/images/library.jpg" }
+      { "title": "1. Gaushala Development", "description": "Safe, all-weather shelter to provide our cows with a safe, comfortable home, essential for Gau Seva.", "image": "/images/gaushala-cows.jpg" },
+      { "title": "2. Empowering Our Teachers", "description": "Providing humble, dignified living spaces for our dedicated teachers with basic amenities.", "image": "/images/teachers-quarters.jpg" },
+      { "title": "3. Yagyashala Construction", "description": "A sacred space essential for our students' sadhana to learn and perform Vedic yagya ceremonies.", "image": "/images/yagya-ceremony.jpg" },
+      { "title": "4. Guest Rooms", "description": "Simple, clean accommodation for visiting devotees, parents, and scholars.", "image": "/images/guest-room.jpg" },
+      { "title": "5. Temple Hall", "description": "A dedicated and inspiring space for our beloved Deities, daily worship, and large gatherings.", "image": "/images/temple-hall-render.jpg" },
+      { "title": "6. Vegetable Farms", "description": "Developing our surrounding land to grow organic vegetables and grains, promoting self-sufficiency.", "image": "/images/vegetable-farm.jpg" },
+      { "title": "7. Student Library", "description": "Creating a peaceful space for students to study, research, and gain access to essential texts.", "image": "/images/library-shelves.jpg" }
+    ]
+  },
+  "admissions": {
+    "faqs": [
+      { "q": "What is the age requirement for admission?", "a": "We currently accept students who have completed their 5th Standard (typically around 10-11 years old and above)." },
+      { "q": "What is the admission process?", "a": "The process is designed to ensure alignment with Gurukul values: <br>1. Submit Registration Inquiry<br>2. Personal Meeting with Parents & Student<br>3. Entrance Test (Reading & Logic)<br>4. Submit Official Forms<br>5. Parent Orientation<br>6. 7-Day Trial Period<br>7. Final Confirmation of Enrollment." },
+      { "q": "Are there tuition fees?", "a": "We do not charge mandatory tuition fees. Education is offered freely. We request voluntary contributions to help cover daily operations and prasadam." }
+    ]
+  },
+  "donate": {
+    "seva_options": [
+      { "title": "Sponsor Prasadam", "desc": "₹501 covers one day of prasadam for all students." },
+      { "title": "Sponsor a Student", "desc": "₹1,100 provides a set of Vedic and Modern textbooks." },
+      { "title": "General Seva", "desc": "Contribute any amount towards the Gurukula operations." }
     ]
   }
 }
