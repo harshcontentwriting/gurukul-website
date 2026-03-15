@@ -1,71 +1,56 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admissions | BVG Murbad</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@600&display=swap" rel="stylesheet">
-    <script src="https://unpkg.com/lucide@latest"></script>
     <style>
         body { font-family: 'Inter', sans-serif; background-color: #fdfaf6; }
-        h1, h2, h3 { font-family: 'Lora', serif; }
-        .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s ease-out; }
+        .faq-step { border-left: 4px solid #F59E0B; background: white; padding: 1.5rem; border-radius: 0.75rem; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
     </style>
 </head>
 <body>
-    <header class="bg-white/80 backdrop-blur-lg sticky top-0 z-50 shadow-md">
-        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <div class="flex items-center space-x-3">
-                <img src="/images/logo.png" alt="BVG Logo" class="h-12 w-12 rounded-full">
-                <a href="/" class="text-xl font-bold text-gray-800">BVG Murbad</a>
-            </div>
-            <nav class="hidden md:flex space-x-6">
-                <a href="/" class="text-gray-600">Home</a>
-                <a href="/admissions.html" class="text-teal-600 font-bold border-b-2 border-teal-600">Admissions</a>
-                <a href="/donate.html" class="bg-amber-500 text-white font-bold py-2 px-5 rounded-full">Donate</a>
-            </nav>
-        </div>
+    <header class="bg-white shadow-md p-4 flex justify-between items-center">
+        <span class="font-bold text-xl">BVG Murbad</span>
+        <a href="/" class="text-teal-600 font-medium">Back to Home</a>
     </header>
 
     <main class="py-16 container mx-auto px-6">
+        <div class="text-center mb-16">
+            <h1 class="text-4xl font-bold mb-4">Admissions Process</h1>
+            <p class="text-gray-600 max-w-2xl mx-auto">Ensuring student and family alignment with Gurukul values.</p>
+        </div>
+
         <div class="grid lg:grid-cols-2 gap-12">
-            <div class="bg-white p-8 rounded-xl shadow-xl border-t-4 border-amber-500">
-                <h2 class="text-2xl font-bold mb-6">Submit Your Inquiry</h2>
-                <form class="space-y-4">
-                    <input type="text" placeholder="Parent's Name" class="w-full px-4 py-2 border rounded-lg">
-                    <input type="tel" placeholder="Phone Number" class="w-full px-4 py-2 border rounded-lg">
-                    <button type="submit" class="w-full bg-teal-600 text-white font-bold py-3 rounded-lg shadow-md">Submit Inquiry</button>
-                </form>
+            <div class="space-y-6">
+                <h2 class="text-2xl font-bold mb-6 text-teal-800">The 7-Step Journey</h2>
+                <div id="steps-container" class="space-y-4"></div>
             </div>
-            <div>
-                <h2 class="text-2xl font-bold mb-8">Frequently Asked Questions</h2>
-                <div id="faq-container" class="space-y-4"></div>
+
+            <div class="bg-white p-8 rounded-2xl shadow-xl border-t-4 border-teal-600 h-fit">
+                <h2 class="text-2xl font-bold mb-6">Inquiry Form</h2>
+                <form class="space-y-4">
+                    <input type="text" placeholder="Guardian Name" class="w-full p-3 border rounded-lg">
+                    <input type="tel" placeholder="Phone Number" class="w-full p-3 border rounded-lg">
+                    <textarea placeholder="Your Message" class="w-full p-3 border rounded-lg h-32"></textarea>
+                    <button class="w-full bg-teal-600 text-white font-bold py-3 rounded-lg">Submit Request</button>
+                </form>
             </div>
         </div>
     </main>
 
     <script>
         fetch('/_data/content.json').then(res => res.json()).then(data => {
-            const container = document.getElementById('faq-container');
-            data.admissions.faq_items.forEach((item, index) => {
-                container.innerHTML += `
-                    <div class="bg-white p-4 rounded-xl shadow border-l-4 border-amber-500">
-                        <button class="w-full text-left font-bold text-gray-800 flex justify-between" onclick="toggleFaq(${index})">
-                            ${item.question} <i data-lucide="chevron-down" id="icon-${index}"></i>
-                        </button>
-                        <div id="faq-ans-${index}" class="faq-answer pt-4 text-gray-600 text-sm">
-                            <p>${item.answer}</p>
-                        </div>
-                    </div>
-                `;
-            });
-            lucide.createIcons();
+            const container = document.getElementById('steps-container');
+            container.innerHTML = data.admissions.faq_items.map((item, i) => `
+                <div class="faq-step">
+                    <h3 class="font-bold text-teal-700 mb-1">Step ${i+1}: ${item.question.split('. ')[1] || item.question}</h3>
+                    <p class="text-gray-600 text-sm">${item.answer}</p>
+                </div>
+            `).join('');
         });
-        function toggleFaq(index) {
-            const ans = document.getElementById(`faq-ans-${index}`);
-            ans.style.maxHeight = (ans.style.maxHeight && ans.style.maxHeight !== '0px') ? '0px' : ans.scrollHeight + 'px';
-        }
     </script>
 </body>
 </html>
