@@ -5,76 +5,83 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Academics | BVG Murbad</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@600&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
     <style>
-        :root { --bg-color: #fdfaf6; --primary-color: #0D9488; }
-        body { font-family: 'Inter', sans-serif; background-color: var(--bg-color); color: #374151; }
+        body { font-family: 'Inter', sans-serif; background-color: #fdfaf6; color: #374151; }
         h1, h2, h3, h4 { font-family: 'Lora', serif; }
-        .timeline-item { position: relative; padding-left: 2rem; padding-bottom: 2.5rem; }
-        .timeline-dot { position: absolute; left: 0; top: 0; height: 0.75rem; width: 0.75rem; background-color: var(--primary-color); border-radius: 9999px; }
-        .timeline-line { position: absolute; left: 0.35rem; top: 0; bottom: 0; width: 2px; background-color: #E5E7EB; }
+        .timeline-item { position: relative; padding-left: 2rem; padding-bottom: 2rem; border-left: 2px solid #E5E7EB; margin-left: 1rem; }
+        .timeline-dot { position: absolute; left: -0.45rem; top: 0; height: 0.8rem; width: 0.8rem; background-color: #0D9488; border-radius: 50%; }
+        .pillar-card { border-top: 4px solid #0D9488; }
     </style>
 </head>
-<body class="antialiased">
-    <header class="bg-white/80 backdrop-blur-lg sticky top-0 z-50 shadow-md">
+<body>
+    <header class="bg-white shadow-sm sticky top-0 z-50">
         <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <div class="flex items-center space-x-3">
-                <img src="/images/logo.png" alt="BVG Logo" class="h-12 w-12 rounded-full">
-                <a href="/" class="text-xl font-bold">BVG Murbad</a>
-            </div>
-            <nav class="hidden md:flex items-center space-x-6">
+            <span class="text-xl font-bold">BVG Murbad</span>
+            <nav class="hidden md:flex space-x-6 text-sm">
                 <a href="/" class="hover:text-teal-600">Home</a>
-                <a href="/about.html" class="hover:text-teal-600">About Us</a>
-                <a href="/academics.html" class="text-teal-600 font-bold border-b-2 border-teal-600">Academics</a>
-                <a href="/projects.html" class="hover:text-teal-600">Projects</a>
-                <a href="/admissions.html" class="hover:text-teal-600">Admissions</a>
-                <a href="/donate.html" class="bg-amber-500 text-white py-2 px-5 rounded-full">Donate</a>
+                <a href="/academics.html" class="text-teal-600 font-bold">Academics</a>
+                <a href="/donate.html" class="bg-amber-500 text-white px-4 py-2 rounded-full">Donate</a>
             </nav>
         </div>
     </header>
 
     <main>
-        <section class="bg-teal-900 text-white text-center py-20">
-            <h1 id="academics-title" class="text-4xl md:text-5xl font-bold">Curriculum & Daily Life</h1>
-            <p id="academics-subtitle" class="text-lg mt-4 max-w-3xl mx-auto">Loading...</p>
+        <section class="bg-teal-900 text-white py-16 text-center">
+            <div class="container mx-auto px-6">
+                <h1 id="aca-title" class="text-4xl font-bold mb-2">A Balanced Curriculum</h1>
+                <p id="aca-sub" class="text-teal-100">Character, Competence, and Lifelong Devotion.</p>
+            </div>
         </section>
 
-        <section class="py-20 bg-white">
+        <section class="py-12 bg-white">
             <div class="container mx-auto px-6">
-                <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">A Day in the Life</h2>
-                <div class="max-w-2xl mx-auto relative">
-                    <div class="timeline-line"></div>
-                    <div id="schedule-container"></div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="pillar-card bg-gray-50 p-6 rounded-xl shadow-sm">
+                        <h3 class="text-xl font-bold text-teal-800 mb-3">Spiritual Foundation</h3>
+                        <p id="spirit-text" class="text-sm text-gray-600"></p>
+                    </div>
+                    <div class="pillar-card bg-gray-50 p-6 rounded-xl shadow-sm">
+                        <h3 class="text-xl font-bold text-teal-800 mb-3">Modern Knowledge</h3>
+                        <p id="modern-text" class="text-sm text-gray-600"></p>
+                    </div>
+                    <div class="pillar-card bg-gray-50 p-6 rounded-xl shadow-sm">
+                        <h3 class="text-xl font-bold text-teal-800 mb-3">Practical Skills</h3>
+                        <p id="skills-text" class="text-sm text-gray-600"></p>
+                    </div>
                 </div>
             </div>
         </section>
+
+        <section class="py-12 bg-gray-50 text-center">
+            <h2 class="text-3xl font-bold mb-10">A Day in the Life</h2>
+            <div id="schedule-list" class="max-w-xl mx-auto text-left">
+                </div>
+        </section>
     </main>
 
-    <footer class="bg-gray-900 text-white py-10 text-center text-sm">
-        <p>&copy; 2026 Bhaktivedanta Vidyabhavan Gurukula. All Rights Reserved.</p>
-    </footer>
-
     <script>
-        fetch('/_data/content.json')
-            .then(res => res.json())
-            .then(data => {
-                document.getElementById('academics-title').innerText = data.academics.title;
-                document.getElementById('academics-subtitle').innerText = data.academics.subtitle;
+        fetch('/_data/content.json').then(res => res.json()).then(data => {
+            const a = data.academics;
+            document.getElementById('aca-title').innerText = a.title;
+            document.getElementById('aca-sub').innerText = a.subtitle;
+            document.getElementById('spirit-text').innerText = a.spiritual_text;
+            document.getElementById('modern-text').innerText = a.academic_text;
+            document.getElementById('skills-text').innerText = a.skills_text;
 
-                const container = document.getElementById('schedule-container');
-                container.innerHTML = '';
-                data.academics.daily_schedule.forEach(item => {
-                    container.innerHTML += `
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <h4 class="font-bold text-teal-700">${item.time}</h4>
-                            <p class="text-gray-700 font-semibold">${item.activity}</p>
-                        </div>
-                    `;
-                });
+            const sched = document.getElementById('schedule-list');
+            sched.innerHTML = '';
+            a.daily_schedule.forEach(item => {
+                sched.innerHTML += `
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <span class="font-bold text-teal-700 text-sm">${item.time}</span>
+                        <p class="text-gray-800 font-medium">${item.activity}</p>
+                    </div>
+                `;
             });
-        lucide.createIcons();
+        });
     </script>
 </body>
 </html>
