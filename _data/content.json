@@ -18,7 +18,7 @@
     "prabhupada_title": "Founder-Ācārya & Foundation of our Movement",
     "maharaj_image": "/images/whatsapp-image-2025-06-15-at-12.30.38-pm.jpeg",
     "maharaj_name": "HH Bhakti Raghava Swami Maharaj",
-    "maharaj_title": "Spiritual Guide & Revere Guru Maharaj",
+    "maharaj_title": "Spiritual Guide & Revered Guru Maharaj",
     "das_prabhu_image": "/images/whatsapp-image-2025-06-15-at-12.30.40-pm.jpeg",
     "das_prabhu_name": "HG Gadadhar Das Prabhu",
     "das_prabhu_title": "Shiksha Guru & Direct Educator"
@@ -30,24 +30,29 @@
       {
         "name": "HG Sarvabhuta Devi Dasi",
         "photo": "/images/whatsapp-image-2025-06-12-at-10.19.35-am.jpeg",
-        "description": "Principal of BVG Murbad. With an MSc in Environment Science and BEd, she brings 15+ years of teaching experience and a background in corporate management (CDM Program Manager) to the Gurukula."
+        "description": "Principal of BVG Murbad. With an MSc in Environment Science and BEd, she brings 15+ years of teaching experience and a background in corporate management."
       },
       {
         "name": "HG Rasanath Das",
         "photo": "/images/whatsapp-image-2025-06-12-at-10.19.35-am.jpeg",
-        "description": "Administrator & Spiritual Teacher. A Physics graduate with a PG in Finance, he balances a career in investment banking with serving the Gurukula's administrative and spiritual needs."
+        "description": "Administrator & Spiritual Teacher. A Physics graduate with a PG in Finance, he serves in investment banking while managing the Gurukula’s administration and teaching Srimad Bhagavad Gita."
+      },
+      {
+        "name": "Bhakt Prasad Barakade",
+        "photo": "/images/img-20250720-wa0003.jpg",
+        "description": "Full-time teacher for Marathi and Hindi. A district-level wrestler pursuing a degree in Sanskrit, he oversees the physical fitness and traditional Indian games for our students."
       },
       {
         "name": "Bhakt Harsh Sharma",
         "photo": "/images/whatsapp-image-2025-06-12-at-10.19.35-am.jpeg",
-        "description": "Currently pursuing an MSc in International Management at JMU Würzburg, Germany, dedicated to the development of the Gurukula's digital and organizational systems."
+        "description": "Former Gurukula Volunteer. Currently pursuing an MSc in Management International at JMU Würzburg, Germany."
       }
     ]
   },
   "academics": {
     "title": "A Balanced Curriculum",
     "subtitle": "Character, Competence, and Lifelong Devotion.",
-    "spiritual_text": "Daily Sadhana includes Mangala Arati, Tulasi Puja, Chanting, and Shloka memorization. We study Bhagavad-gita As It Is, Srimad Bhagavatam, and Ramayana/Mahabharata for moral values.",
+    "spiritual_text": "Daily Spiritual Activities include Mangala Arati, Tulasi Puja, Chanting, and Shloka memorization with meanings. We study Bhagavad-gita As It Is, Srimad Bhagavatam, and Ramayana/Mahabharata.",
     "academic_text": "We follow the State Board Curriculum (MSBOS/NIOS) with regular assessments, spoken English development, and guided reading sessions in our library.",
     "skills_text": "Students engage in Gauseva, organic farming, traditional Indian games like Kho-Kho and Kabaddi, yoga, and leadership training.",
     "daily_schedule": [
@@ -60,30 +65,75 @@
       { "time": "6:00 PM", "activity": "Gaura Arati & Evening Study" }
     ]
   },
+  "projects": {
+    "title": "Our Upcoming Projects",
+    "subtitle": "Building the foundation for a sustainable Vedic community.",
+    "projects": [
+      {
+        "title": "New Gaushala",
+        "summary": "Safe, all-weather shelter for our cows.",
+        "description": "Our vision is to build a new Gaushala equipped with exhaust fans, ceiling fans, warm lights, and proper fodder storage.",
+        "image": "/images/whatsapp-image-2025-06-15-at-12.30.36-pm.jpeg"
+      },
+      {
+        "title": "Teachers' Quarters",
+        "summary": "Dignified living spaces for our mentors.",
+        "description": "Simple, clean, and functional living spaces to support our teachers' dedicated service in Shiksha, Sadhana, and Seva.",
+        "image": "https://placehold.co/600x400?text=Teachers+Room"
+      },
+      {
+        "title": "Yagyashala",
+        "summary": "A sacred space for Vedic rituals.",
+        "description": "A dedicated space where students can learn and perform daily rituals and the science of yagya.",
+        "image": "https://placehold.co/600x400?text=Yagyashala"
+      }
+    ]
+  },
   "admissions": {
     "title": "Admission Process",
-    "subtitle": "Aligning family values with Gurukul discipline.",
-    "form_heading": "Step 1: Submit Inquiry",
+    "subtitle": "The process ensures student and family alignment with Gurukul values and lifestyle[cite: 1, 2].",
+    "form_heading": "Submit Your Inquiry",
     "faq_heading": "Our 7-Step Enrollment Journey",
     "faq_items": [
-      { "question": "1. Registration", "answer": "Complete the form with basic details to help us understand the student's background." },
-      { "question": "2. Personal Meeting", "answer": "An interaction to understand the student's personality and the family's commitment to the Gurukul system." },
-      { "question": "3. Entrance Test", "answer": "A same-day evaluation of reading, writing, logical thinking, and emotional maturity." },
-      { "question": "4. Formal Submission", "answer": "Submitting the official admission form and required documentation." },
-      { "question": "5. Parent Orientation", "answer": "A briefing on lifestyle, discipline, daily routine, and communication guidelines." },
-      { "question": "6. 7-Day Trial Period", "answer": "The student experiences the lifestyle and interactions firsthand to ensure a right fit." },
-      { "question": "7. Final Confirmation", "answer": "The student confirms their willingness to continue and enrollment is completed." }
+      { 
+        "question": "1. Registration", 
+        "answer": "Parents complete a registration form with basic student and family details to initiate the process[cite: 1, 4, 5]." 
+      },
+      { 
+        "question": "2. Personal Meeting", 
+        "answer": "An interaction to understand the student's personality, natural inclinations, and the family's outlook toward the Gurukul system[cite: 1, 6, 7, 10, 11]." 
+      },
+      { 
+        "question": "3. Entrance Test & Evaluation", 
+        "answer": "A same-day assessment of reading, writing, comprehension, logical thinking, and emotional maturity[cite: 1, 13, 14, 15, 19]." 
+      },
+      { 
+        "question": "4. Admission Form Submission", 
+        "answer": "Submission of the official admission form, required documents, and an undertaking form[cite: 1, 21, 22]." 
+      },
+      { 
+        "question": "5. Parent Orientation", 
+        "answer": "A briefing on Gurukul rules, discipline, daily routine, and communication guidelines[cite: 1, 24, 25, 27, 30]." 
+      },
+      { 
+        "question": "6. 7-Day Trial Period", 
+        "answer": "A trial allowing the student to experience the lifestyle, routines, and interaction with teachers firsthand[cite: 1, 33, 34, 36, 38]." 
+      },
+      { 
+        "question": "7. Final Confirmation", 
+        "answer": "Upon the student's willingness to continue after the trial, enrollment for the academic year is completed[cite: 1, 40, 41, 42]." 
+      }
     ]
   },
   "donate": {
     "title": "Support Our Seva",
-    "subtitle": "Empower the next generation of devotees through your generosity.",
+    "subtitle": "Your contribution directly supports the education and spiritual growth of our students.",
     "upi_qr_image": "/images/whatsapp-image-2025-06-15-at-12.30.36-pm.jpeg",
-    "upi_note": "Please note: Trust formation is in process. Donations go to the Principal's personal UPI for now.",
+    "upi_note": "Please note: Trust formation is in process. Donations currently go to the Principal's personal UPI.",
     "bank_donation_info": "Bank: Indian Overseas Bank\nAccount: Bhakti vedanta Vidyabhavan Trust\nA/C: 379101000001800\nIFSC: IOBA0003791",
     "seva_options": [
       { "title": "Sponsor Prasadam", "description": "₹501 covers one day of prasadam for all students.", "amount": "₹501" },
-      { "title": "Educational Supplies", "description": "Covers sets of Vedic and Modern textbooks.", "amount": "₹1,100" }
+      { "title": "Educational Supplies", "description": "₹1,100 provides a set of Vedic and Modern textbooks.", "amount": "₹1,100" }
     ]
   }
 }
