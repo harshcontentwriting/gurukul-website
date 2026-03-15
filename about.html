@@ -1,53 +1,160 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Us | BVG Murbad</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
     <style>
-        body { font-family: 'Inter', sans-serif; background-color: #fdfaf6; }
-        h1, h2, h3 { font-family: 'Lora', serif; }
+        body { font-family: 'Inter', sans-serif; background-color: #fdfaf6; color: #374151; }
+        h1, h2, h3, h4 { font-family: 'Lora', serif; }
+        details > summary { list-style: none; }
+        details > summary::-webkit-details-marker { display: none; }
     </style>
 </head>
-<body>
-    <header class="bg-white shadow-sm p-4 flex justify-between items-center">
-        <span class="font-bold text-xl">BVG Murbad</span>
-        <nav class="space-x-4 text-sm font-semibold">
-            <a href="/">Home</a><a href="/about.html" class="text-teal-600">About Us</a><a href="/donate.html" class="bg-amber-500 text-white px-3 py-1 rounded-full">Donate</a>
-        </nav>
+<body class="antialiased">
+
+    <header class="bg-white/95 backdrop-blur-lg sticky top-0 z-50 shadow-sm border-b border-gray-100">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <img src="/images/logo.png" alt="BVG Logo" class="h-10 w-10 md:h-12 md:w-12 rounded-full border border-teal-100">
+                <a href="/" class="text-lg md:text-xl font-bold text-gray-800 tracking-tight font-serif">BVG Murbad</a>
+            </div>
+            <nav class="hidden md:flex items-center space-x-6 lg:space-x-8 text-sm font-semibold text-gray-700">
+                <a href="/" class="hover:text-teal-600 transition">Home</a>
+                <a href="/about.html" class="text-teal-600 border-b-2 border-teal-600 pb-1">About Us</a>
+                <a href="/academics.html" class="hover:text-teal-600 transition">Academics</a>
+                <a href="/projects.html" class="hover:text-teal-600 transition">Projects</a>
+                <a href="/admissions.html" class="hover:text-teal-600 transition">Admissions</a>
+                <a href="/donate.html" class="bg-amber-500 hover:bg-amber-600 text-white py-2 px-5 rounded-full shadow-md transition">Donate</a>
+            </nav>
+            <button id="mobile-menu-btn" class="md:hidden text-gray-700 hover:text-teal-600"><i data-lucide="menu"></i></button>
+        </div>
+        <div id="mobile-nav" class="hidden bg-white border-t md:hidden flex-col p-4 space-y-4 font-medium text-gray-700 shadow-lg absolute w-full left-0">
+            <a href="/" class="hover:text-teal-600 block">Home</a>
+            <a href="/about.html" class="text-teal-600 block">About Us</a>
+            <a href="/academics.html" class="hover:text-teal-600 block">Academics</a>
+            <a href="/projects.html" class="hover:text-teal-600 block">Projects</a>
+            <a href="/admissions.html" class="hover:text-teal-600 block">Admissions</a>
+            <a href="/donate.html" class="text-amber-600 font-bold block">Donate</a>
+        </div>
     </header>
 
-    <main class="py-16 container mx-auto px-6">
-        <h1 class="text-4xl font-bold text-center mb-12">Our Story & Lineage</h1>
-        
-        <div class="max-w-3xl mx-auto space-y-4 mb-20">
-            <details class="bg-white p-4 rounded-xl shadow border-l-4 border-amber-500">
-                <summary class="font-bold cursor-pointer">Srila Prabhupada's Vision</summary>
-                <p class="mt-4 text-gray-600 text-sm">Srila Prabhupada established the Gurukula system to create "perfect gentlemen." He wanted students to be proficient in both spiritual science and material skills...</p>
-            </details>
-            <details class="bg-white p-4 rounded-xl shadow border-l-4 border-amber-500">
-                <summary class="font-bold cursor-pointer">HH Bhakti Raghava Swami Maharaj</summary>
-                <p class="mt-4 text-gray-600 text-sm">Maharaj has dedicated his life to the Daiva Varṇāśrama mission, establishing rural communities that emphasize self-sufficiency and cow protection.</p>
-            </details>
-        </div>
+    <main>
+        <section class="bg-teal-900 text-white py-20 md:py-28 text-center relative overflow-hidden">
+            <div class="absolute inset-0 bg-black/20"></div>
+            <div class="container mx-auto px-6 relative z-10">
+                <p class="text-sm uppercase tracking-widest text-teal-300 font-semibold mb-3">Our Roots</p>
+                <h1 class="text-4xl md:text-5xl font-bold mb-4 font-serif">Our Sacred Mission</h1>
+                <p class="text-lg md:text-xl text-teal-50 max-w-3xl mx-auto">Founded on the principles of Simple Living and High Thinking.</p>
+            </div>
+        </section>
 
-        <h2 class="text-3xl font-bold text-center mb-10">Meet the Team</h2>
-        <div id="team" class="grid md:grid-cols-4 gap-6"></div>
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-6 max-w-4xl">
+                <div class="mb-16 text-center">
+                    <p id="a-story" class="text-gray-700 leading-relaxed text-lg mb-6"></p>
+                </div>
+
+                <h2 class="text-3xl font-bold text-center mb-10 text-gray-800 font-serif">Our Spiritual Lineage</h2>
+                <div class="space-y-6 mb-20">
+                    <details class="group bg-gray-50 rounded-2xl shadow-md border-l-4 border-amber-500 p-6 cursor-pointer">
+                        <summary class="flex justify-between items-center font-bold text-lg text-gray-800">
+                            Srila Prabhupada's Vision
+                            <i data-lucide="chevron-down" class="text-amber-500 group-open:rotate-180 transition-transform"></i>
+                        </summary>
+                        <p id="l-p" class="mt-4 text-gray-600 leading-relaxed pt-4 border-t border-gray-200"></p>
+                    </details>
+                    <details class="group bg-gray-50 rounded-2xl shadow-md border-l-4 border-amber-500 p-6 cursor-pointer">
+                        <summary class="flex justify-between items-center font-bold text-lg text-gray-800">
+                            HH Bhakti Raghava Swami Maharaj
+                            <i data-lucide="chevron-down" class="text-amber-500 group-open:rotate-180 transition-transform"></i>
+                        </summary>
+                        <p id="l-m" class="mt-4 text-gray-600 leading-relaxed pt-4 border-t border-gray-200"></p>
+                    </details>
+                    <details class="group bg-gray-50 rounded-2xl shadow-md border-l-4 border-amber-500 p-6 cursor-pointer">
+                        <summary class="flex justify-between items-center font-bold text-lg text-gray-800">
+                            HG Gadadhar Das Prabhu
+                            <i data-lucide="chevron-down" class="text-amber-500 group-open:rotate-180 transition-transform"></i>
+                        </summary>
+                        <p id="l-d" class="mt-4 text-gray-600 leading-relaxed pt-4 border-t border-gray-200"></p>
+                    </details>
+                </div>
+
+                <h2 class="text-3xl font-bold text-center mb-12 text-gray-800 font-serif">Meet the BVG Team</h2>
+                <div id="a-team" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    </div>
+            </div>
+        </section>
     </main>
 
+    <footer class="bg-gray-900 text-white pt-16 pb-8 border-t-4 border-amber-500">
+        <div class="container mx-auto px-6 grid md:grid-cols-3 gap-12 border-b border-gray-800 pb-10">
+            <div>
+                <div class="flex items-center space-x-3 mb-6">
+                    <img src="/images/logo.png" class="h-10 w-10 rounded-full bg-white p-0.5">
+                    <h3 class="text-amber-400 font-bold text-xl font-serif tracking-wide">BVG Murbad</h3>
+                </div>
+                <p id="f-addr" class="text-gray-400 text-sm leading-relaxed mb-6"></p>
+                <div class="flex space-x-4">
+                    <a id="f-fb" href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                    <a id="f-ig" href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                    <a id="f-yt" href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><i data-lucide="youtube" class="w-5 h-5"></i></a>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-lg mb-6 font-serif">Quick Links</h3>
+                <div class="grid grid-cols-2 gap-4 text-sm text-gray-400">
+                    <a href="/" class="hover:text-amber-400 transition">Home</a>
+                    <a href="/about.html" class="hover:text-amber-400 transition">Our Story</a>
+                    <a href="/academics.html" class="hover:text-amber-400 transition">Curriculum</a>
+                    <a href="/projects.html" class="hover:text-amber-400 transition">Projects & Seva</a>
+                    <a href="/admissions.html" class="hover:text-amber-400 transition">Admissions</a>
+                    <a href="/donate.html" class="hover:text-amber-400 transition">Support Us</a>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-lg mb-6 font-serif">Contact Us</h3>
+                <div class="flex items-start space-x-3 text-gray-400 text-sm mb-4">
+                    <i data-lucide="phone" class="w-5 h-5 text-teal-500 mt-0.5"></i>
+                    <p id="f-phone"></p>
+                </div>
+            </div>
+        </div>
+        <p class="text-center text-gray-500 text-xs mt-8">&copy; 2026 Bhaktivedanta Vidyabhavan Gurukula. All Rights Reserved.</p>
+    </footer>
+
     <script>
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const nav = document.getElementById('mobile-nav');
+            nav.classList.toggle('hidden');
+            nav.classList.toggle('flex');
+        });
+
         fetch('/_data/content.json').then(res => res.json()).then(data => {
-            document.getElementById('team').innerHTML = data.about.team_members.map(m => `
-                <div class="bg-white p-6 rounded-xl shadow text-center">
-                    <img src="${m.photo}" class="w-24 h-24 mx-auto rounded-full mb-4 border-2 border-teal-600 object-cover">
-                    <h3 class="font-bold text-sm">${m.name}</h3>
-                    <p class="text-gray-500 text-xs mt-2">${m.description}</p>
+            document.getElementById('a-story').innerText = data.about.full_story;
+            document.getElementById('l-p').innerText = data.lineage.prabhupada;
+            document.getElementById('l-m').innerText = data.lineage.maharaj;
+            document.getElementById('l-d').innerText = data.lineage.das_prabhu;
+            
+            document.getElementById('a-team').innerHTML = data.about.team_members.map(m => `
+                <div class="bg-white p-6 rounded-2xl shadow-lg text-center hover:-translate-y-2 transition duration-300 border-t-4 border-teal-600">
+                    <img src="${m.photo}" class="w-24 h-24 mx-auto rounded-full mb-4 border-4 border-gray-50 object-cover shadow-sm">
+                    <h3 class="font-bold text-gray-800 mb-2">${m.name}</h3>
+                    <p class="text-gray-500 text-xs leading-relaxed">${m.description}</p>
                 </div>
             `).join('');
+
+            // Footer
+            document.getElementById('f-addr').innerText = data.global.footer_address;
+            document.getElementById('f-phone').innerText = data.global.contact_phone;
+            document.getElementById('f-fb').href = data.global.facebook_link;
+            document.getElementById('f-ig').href = data.global.instagram_link;
+            document.getElementById('f-yt').href = data.global.youtube_link;
+            lucide.createIcons();
         });
-        lucide.createIcons();
     </script>
 </body>
 </html>
