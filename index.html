@@ -10,11 +10,13 @@
     <style>
         :root { --bg-color: #fdfaf6; --primary-color: #0D9488; --accent-color: #F59E0B; }
         body { font-family: 'Inter', sans-serif; background-color: var(--bg-color); color: #374151; }
-        h1, h2, h3 { font-family: 'Lora', serif; }
+        h1, h2, h3, h4 { font-family: 'Lora', serif; }
         .hero-section { background-size: cover; background-position: center; background-attachment: fixed; }
+        .seva-highlight:hover { transform: translateY(-5px); transition: 0.3s; box-shadow: 0 10px 15px rgba(0,0,0,0.1); }
     </style>
 </head>
 <body class="antialiased">
+
     <header class="bg-white/80 backdrop-blur-lg sticky top-0 z-50 shadow-md">
         <div class="container mx-auto px-6 py-4 flex justify-between items-center">
             <div class="flex items-center space-x-3">
@@ -23,11 +25,11 @@
             </div>
             <nav class="hidden md:flex items-center space-x-6">
                 <a href="/" class="text-teal-600 font-bold border-b-2 border-teal-600">Home</a>
-                <a href="/about.html" class="text-gray-600 hover:text-teal-600">About Us</a>
-                <a href="/academics.html" class="text-gray-600 hover:text-teal-600">Academics</a>
-                <a href="/projects.html" class="text-gray-600 hover:text-teal-600">Projects</a>
-                <a href="/admissions.html" class="text-gray-600 hover:text-teal-600">Admissions</a>
-                <a href="/donate.html" class="bg-amber-500 text-white font-bold py-2 px-5 rounded-full">Donate</a>
+                <a href="/about.html" class="text-gray-600">About Us</a>
+                <a href="/academics.html" class="text-gray-600">Academics</a>
+                <a href="/projects.html" class="text-gray-600">Projects</a>
+                <a href="/admissions.html" class="text-gray-600">Admissions</a>
+                <a href="/donate.html" class="bg-amber-500 text-white font-bold py-2 px-5 rounded-full shadow-lg">Donate</a>
             </nav>
         </div>
     </header>
@@ -36,11 +38,51 @@
         <section id="hero-bg" class="hero-section text-white py-24 md:py-40">
             <div class="bg-black/40 py-16">
                 <div class="container mx-auto px-6 text-center">
-                    <h1 id="hero-headline" class="text-4xl md:text-6xl font-extrabold mb-4">Loading...</h1>
-                    <p id="hero-subheadline" class="text-xl mb-8"></p>
-                    <div class="space-x-4">
-                        <a href="/admissions.html" class="bg-amber-500 text-gray-900 font-bold py-3 px-8 rounded-full">Admissions</a>
-                        <a href="/donate.html" class="bg-teal-600 text-white font-bold py-3 px-8 rounded-full">Support Seva</a>
+                    <h1 id="hero-headline" class="text-4xl md:text-6xl font-extrabold mb-4 leading-tight">Loading...</h1>
+                    <p id="hero-subheadline" class="text-xl md:text-2xl font-light max-w-4xl mx-auto mb-8"></p>
+                    <div class="flex flex-col md:flex-row justify-center gap-4">
+                        <a href="/admissions.html" class="bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold py-3 px-8 rounded-full shadow-xl text-lg">Admissions Inquiry</a>
+                        <a href="/donate.html" class="bg-teal-600 hover:bg-teal-700 text-white font-bold py-3 px-8 rounded-full shadow-xl text-lg">Support Our Seva</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <div class="seva-highlight p-6 rounded-xl shadow-lg border-t-4 border-teal-600">
+                        <i data-lucide="graduation-cap" class="w-10 h-10 text-teal-600 mx-auto mb-4"></i>
+                        <h3 class="text-xl font-bold mb-2">Balanced Academics</h3>
+                        <p class="text-gray-600 text-sm">Vedic scriptures taught alongside NIOS/MSBOS curriculum for holistic growth.</p>
+                        <a href="/academics.html" class="text-teal-600 font-medium text-xs mt-3 block hover:underline">View Curriculum &rarr;</a>
+                    </div>
+                    <div class="seva-highlight p-6 rounded-xl shadow-lg border-t-4 border-teal-600">
+                        <i data-lucide="paw-print" class="w-10 h-10 text-teal-600 mx-auto mb-4"></i>
+                        <h3 class="text-xl font-bold mb-2">Gau Seva & Krishi</h3>
+                        <p class="text-gray-600 text-sm">Cow care and organic farming fostering self-reliance and reverence for nature.</p>
+                        <a href="/projects.html" class="text-teal-600 font-medium text-xs mt-3 block hover:underline">Support Gau Seva &rarr;</a>
+                    </div>
+                    <div class="seva-highlight p-6 rounded-xl shadow-lg border-t-4 border-teal-600">
+                        <i data-lucide="heart" class="w-10 h-10 text-teal-600 mx-auto mb-4"></i>
+                        <h3 class="text-xl font-bold mb-2">No Tuition Fees</h3>
+                        <p class="text-gray-600 text-sm">Education is offered freely. We rely on the voluntary support of our donors.</p>
+                        <a href="/donate.html" class="text-teal-600 font-medium text-xs mt-3 block hover:underline">Offer Your Donation &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Vision: Daiva Varṇāśrama Dharma</h2>
+                        <p class="text-lg text-gray-700 mb-6">Established under the guidance of <strong>H.H. Bhakti Raghava Swami Maharaj</strong>, BVG Murbad is dedicated to reviving God-centered, agrarian, self-sufficient community life.</p>
+                        <a href="/about.html" class="inline-block bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold py-3 px-6 rounded-full shadow-md">Read Our Full Story</a>
+                    </div>
+                    <div>
+                        <img src="/images/iskcon-murbad-village.jpg" alt="Rural village setting" class="rounded-xl shadow-2xl">
                     </div>
                 </div>
             </div>
@@ -48,25 +90,57 @@
 
         <section class="py-20 bg-white">
             <div class="container mx-auto px-6">
-                <h2 class="text-3xl font-bold text-center mb-12">Our Sacred Lineage</h2>
+                <h2 class="text-3xl font-bold text-center mb-4">Our Sacred Lineage</h2>
+                <p class="text-center text-gray-600 mb-12">Following the Guru Śiṣya Paramparā.</p>
                 <div id="lineage-container" class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto"></div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center mb-12">A Snapshot of Gurukula Life</h2>
+                <div id="snapshot-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center max-w-6xl mx-auto">
+                    </div>
+                <div class="text-center mt-10">
+                    <a href="/academics.html" class="text-amber-600 font-bold border-b-2 border-amber-600 pb-1 hover:text-amber-700">View Full Daily Schedule &rarr;</a>
+                </div>
             </div>
         </section>
     </main>
 
-    <footer class="bg-gray-900 text-white py-10 text-center">
-        <p id="footer-address" class="text-sm text-gray-400 mb-2"></p>
-        <p class="text-xs">&copy; <span id="year"></span> Bhaktivedanta Vidyabhavan Gurukula.</p>
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="container mx-auto px-6 grid md:grid-cols-3 gap-10">
+            <div>
+                <h3 class="text-amber-400 font-bold mb-4 text-lg">BVG Gurukula</h3>
+                <p id="footer-addr" class="text-gray-400 text-sm leading-relaxed"></p>
+            </div>
+            <div>
+                <h3 class="text-amber-400 font-bold mb-4 text-lg">Navigate</h3>
+                <nav class="flex flex-col space-y-2 text-sm text-gray-400">
+                    <a href="/about.html" class="hover:text-white">About Us</a>
+                    <a href="/academics.html" class="hover:text-white">Academics</a>
+                    <a href="/projects.html" class="hover:text-white">Projects</a>
+                </nav>
+            </div>
+            <div>
+                <h3 class="text-amber-400 font-bold mb-4 text-lg">Connect</h3>
+                <p id="footer-phone" class="text-sm text-gray-400"></p>
+            </div>
+        </div>
     </footer>
 
     <script>
         fetch('/_data/content.json').then(res => res.json()).then(data => {
+            // Hero
             document.getElementById('hero-headline').innerText = data.homepage.hero_headline;
             document.getElementById('hero-subheadline').innerText = data.homepage.hero_subheadline;
             document.getElementById('hero-bg').style.backgroundImage = `url('${data.homepage.hero_image}')`;
-            document.getElementById('footer-address').innerText = data.global.footer_address;
-            document.getElementById('year').textContent = new Date().getFullYear();
+            
+            // Footer
+            document.getElementById('footer-addr').innerText = data.global.footer_address;
+            document.getElementById('footer-phone').innerText = "Phone: " + data.global.contact_phone;
 
+            // Lineage Injected from JSON
             const lin = data.lineage;
             const masters = [
                 { img: lin.prabhupada_image, name: lin.prabhupada_name, title: lin.prabhupada_title },
@@ -74,10 +148,19 @@
                 { img: lin.das_prabhu_image, name: lin.das_prabhu_name, title: lin.das_prabhu_title }
             ];
             document.getElementById('lineage-container').innerHTML = masters.map(m => `
-                <div class="text-center p-6 bg-gray-50 rounded-xl shadow">
-                    <img src="${m.img}" class="w-32 h-32 mx-auto rounded-full mb-4 border-2 border-amber-500 object-cover">
-                    <h3 class="font-bold">${m.name}</h3>
-                    <p class="text-teal-600 text-sm italic">${m.title}</p>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-lg border-t-4 border-amber-500 text-center flex flex-col items-center">
+                    <img src="${m.img}" class="w-32 h-32 object-cover rounded-full mb-4 border-2 border-amber-500">
+                    <h3 class="text-xl font-bold">${m.name}</h3>
+                    <p class="text-teal-600 font-medium italic text-sm">${m.title}</p>
+                </div>
+            `).join('');
+
+            // Daily Snapshot (Takes items from daily_schedule)
+            const snapshotItems = data.academics.daily_schedule.slice(0, 4);
+            document.getElementById('snapshot-grid').innerHTML = snapshotItems.map(item => `
+                <div class="p-6 bg-white rounded-xl shadow-md border-b-4 border-teal-600">
+                    <h4 class="text-2xl font-bold text-teal-700">${item.time}</h4>
+                    <p class="text-gray-600 mt-2">${item.activity}</p>
                 </div>
             `).join('');
         });
