@@ -5,76 +5,148 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Upcoming Projects | BVG Murbad</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
     <style>
         body { font-family: 'Inter', sans-serif; background-color: #fdfaf6; color: #374151; }
-        h1, h2, h3 { font-family: 'Lora', serif; }
-        .project-card { transition: transform 0.3s ease; border-top: 4px solid #F59E0B; }
-        .project-card:hover { transform: translateY(-5px); }
+        h1, h2, h3, h4 { font-family: 'Lora', serif; }
+        .project-card { transition: all 0.3s ease; }
+        .project-card:hover { transform: translateY(-8px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); }
     </style>
 </head>
-<body>
-    <header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 shadow-sm">
+<body class="antialiased">
+
+    <header class="bg-white/95 backdrop-blur-lg sticky top-0 z-50 shadow-sm border-b border-gray-100">
         <div class="container mx-auto px-6 py-4 flex justify-between items-center">
             <div class="flex items-center space-x-3">
-                <img src="/images/logo.png" alt="Logo" class="h-10 w-10 rounded-full">
-                <span class="text-xl font-bold">BVG Murbad</span>
+                <img src="/images/logo.png" alt="BVG Logo" class="h-10 w-10 md:h-12 md:w-12 rounded-full border border-teal-100">
+                <a href="/" class="text-lg md:text-xl font-bold text-gray-800 tracking-tight font-serif">BVG Murbad</a>
             </div>
-            <nav class="hidden md:flex space-x-6 text-sm font-medium">
-                <a href="/" class="hover:text-teal-600">Home</a>
-                <a href="/about.html" class="hover:text-teal-600">About Us</a>
-                <a href="/academics.html" class="hover:text-teal-600">Academics</a>
-                <a href="/projects.html" class="text-teal-600 font-bold">Projects</a>
-                <a href="/admissions.html" class="hover:text-teal-600">Admissions</a>
-                <a href="/donate.html" class="bg-amber-500 text-white px-4 py-2 rounded-full shadow-md">Donate</a>
+            <nav class="hidden md:flex items-center space-x-6 lg:space-x-8 text-sm font-semibold text-gray-700">
+                <a href="/" class="hover:text-teal-600 transition">Home</a>
+                <a href="/about.html" class="hover:text-teal-600 transition">About Us</a>
+                <a href="/academics.html" class="hover:text-teal-600 transition">Academics</a>
+                <a href="/projects.html" class="text-teal-600 border-b-2 border-teal-600 pb-1">Projects</a>
+                <a href="/admissions.html" class="hover:text-teal-600 transition">Admissions</a>
+                <a href="/donate.html" class="bg-amber-500 hover:bg-amber-600 text-white py-2 px-5 rounded-full shadow-md transition">Donate</a>
             </nav>
+            <button id="mobile-menu-btn" class="md:hidden text-gray-700 hover:text-teal-600"><i data-lucide="menu"></i></button>
+        </div>
+        <div id="mobile-nav" class="hidden bg-white border-t md:hidden flex-col p-4 space-y-4 font-medium text-gray-700 shadow-lg absolute w-full left-0">
+            <a href="/" class="hover:text-teal-600 block">Home</a>
+            <a href="/about.html" class="hover:text-teal-600 block">About Us</a>
+            <a href="/academics.html" class="hover:text-teal-600 block">Academics</a>
+            <a href="/projects.html" class="text-teal-600 block">Projects</a>
+            <a href="/admissions.html" class="hover:text-teal-600 block">Admissions</a>
+            <a href="/donate.html" class="text-amber-600 font-bold block">Donate</a>
         </div>
     </header>
 
     <main>
-        <section class="bg-teal-800 text-white py-20 text-center relative overflow-hidden">
+        <section class="bg-teal-800 text-white py-20 md:py-28 text-center relative overflow-hidden">
             <div class="container mx-auto px-6 relative z-10">
-                <h1 id="projects-title" class="text-4xl md:text-5xl font-bold mb-4">Our Upcoming Projects</h1>
-                <p id="projects-subtitle" class="text-teal-100 max-w-2xl mx-auto">Building the foundation for a sustainable Vedic community.</p>
+                <p class="text-sm uppercase tracking-widest text-teal-300 font-semibold mb-3">Help Us Build the Future</p>
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Our Upcoming Projects</h1>
+                <p class="text-lg md:text-xl text-teal-100 max-w-2xl mx-auto">Your support helps us build a brighter future for our students and a sustainable Vedic community.</p>
             </div>
         </section>
 
-        <section class="py-16 bg-gray-50">
+        <section class="py-20 bg-gray-50">
             <div class="container mx-auto px-6">
-                <div id="projects-container" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div id="projects-container" class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+                    <div class="col-span-full text-center text-gray-500 py-10">
+                        <i data-lucide="loader" class="w-10 h-10 animate-spin mx-auto mb-4 text-teal-500"></i>
+                        <p>Loading projects from our database...</p>
                     </div>
+                </div>
             </div>
         </section>
     </main>
 
-    <footer class="bg-gray-900 text-white py-12 text-center">
-        <p class="text-gray-400 text-sm mb-4">Bhaktivedanta Vidyabhavan Gurukul, Sakurli Village, Murbad</p>
-        <p class="text-xs text-gray-500">&copy; 2026 BVG Murbad. All Rights Reserved.</p>
+    <footer class="bg-gray-900 text-white pt-16 pb-8 border-t-4 border-amber-500">
+        <div class="container mx-auto px-6 grid md:grid-cols-3 gap-12 border-b border-gray-800 pb-10">
+            <div>
+                <div class="flex items-center space-x-3 mb-6">
+                    <img src="/images/logo.png" class="h-10 w-10 rounded-full bg-white p-0.5">
+                    <h3 class="text-amber-400 font-bold text-xl font-serif tracking-wide">BVG Murbad</h3>
+                </div>
+                <p id="f-addr" class="text-gray-400 text-sm leading-relaxed mb-6"></p>
+                <div class="flex space-x-4">
+                    <a id="f-fb" href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                    <a id="f-ig" href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                    <a id="f-yt" href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><i data-lucide="youtube" class="w-5 h-5"></i></a>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-lg mb-6 font-serif">Quick Links</h3>
+                <div class="grid grid-cols-2 gap-4 text-sm text-gray-400">
+                    <a href="/" class="hover:text-amber-400 transition">Home</a>
+                    <a href="/about.html" class="hover:text-amber-400 transition">Our Story</a>
+                    <a href="/academics.html" class="hover:text-amber-400 transition">Curriculum</a>
+                    <a href="/projects.html" class="hover:text-amber-400 transition">Projects & Seva</a>
+                    <a href="/admissions.html" class="hover:text-amber-400 transition">Admissions</a>
+                    <a href="/donate.html" class="hover:text-amber-400 transition">Support Us</a>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-lg mb-6 font-serif">Contact Us</h3>
+                <div class="flex items-start space-x-3 text-gray-400 text-sm mb-4">
+                    <i data-lucide="phone" class="w-5 h-5 text-teal-500 mt-0.5"></i>
+                    <p id="f-phone"></p>
+                </div>
+            </div>
+        </div>
+        <p class="text-center text-gray-500 text-xs mt-8">&copy; 2026 Bhaktivedanta Vidyabhavan Gurukula. All Rights Reserved.</p>
     </footer>
 
     <script>
-        fetch('/_data/content.json').then(res => res.json()).then(data => {
-            const container = document.getElementById('projects-container');
-            container.innerHTML = '';
-            data.projects.projects.forEach(project => {
-                container.innerHTML += `
-                    <div class="project-card bg-white rounded-xl shadow-lg overflow-hidden flex flex-col">
-                        <img src="${project.image}" alt="${project.title}" class="w-full h-48 object-cover bg-gray-200">
-                        <div class="p-6 flex-grow flex flex-col">
-                            <h3 class="text-xl font-bold mb-2">${project.title}</h3>
-                            <p class="text-teal-600 text-xs font-bold uppercase tracking-wider mb-3">${project.summary}</p>
-                            <p class="text-gray-600 text-sm mb-6 flex-grow">${project.description}</p>
-                            <a href="/donate.html" class="bg-teal-600 hover:bg-teal-700 text-white font-bold py-2 px-4 rounded-lg text-center text-sm transition">
-                                Sponsor this Seva
-                            </a>
-                        </div>
-                    </div>
-                `;
-            });
-        }).catch(err => {
-            document.getElementById('projects-container').innerHTML = `<p class="text-center col-span-full text-red-500">Error loading projects. Please check content.json</p>`;
+        // Mobile Menu Logic
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const nav = document.getElementById('mobile-nav');
+            nav.classList.toggle('hidden');
+            nav.classList.toggle('flex');
         });
+
+        // Fetch Data
+        fetch('/_data/content.json')
+            .then(res => res.json())
+            .then(data => {
+                // Populate Projects
+                const container = document.getElementById('projects-container');
+                container.innerHTML = ''; 
+                
+                data.projects.items.forEach((p, index) => {
+                    container.innerHTML += `
+                        <div class="project-card bg-white rounded-2xl shadow-lg border-t-4 border-amber-500 overflow-hidden flex flex-col h-full">
+                            <div class="relative h-56 w-full">
+                                <img src="${p.img}" alt="${p.title}" class="w-full h-full object-cover">
+                                <div class="absolute top-4 left-4 bg-teal-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">Project ${index + 1}</div>
+                            </div>
+                            <div class="p-8 flex flex-col flex-grow">
+                                <h3 class="text-2xl font-bold text-gray-900 mb-3">${p.title}</h3>
+                                <p class="text-gray-600 text-sm leading-relaxed mb-8 flex-grow">${p.desc}</p>
+                                <a href="/donate.html" class="block w-full text-center bg-teal-50 text-teal-700 hover:bg-teal-600 hover:text-white font-bold py-3 rounded-lg transition duration-300">
+                                    Support This Seva
+                                </a>
+                            </div>
+                        </div>
+                    `;
+                });
+
+                // Footer Data
+                document.getElementById('f-addr').innerText = data.global.footer_address;
+                document.getElementById('f-phone').innerText = data.global.contact_phone;
+                document.getElementById('f-fb').href = data.global.facebook_link;
+                document.getElementById('f-ig').href = data.global.instagram_link;
+                document.getElementById('f-yt').href = data.global.youtube_link;
+                
+                lucide.createIcons();
+            })
+            .catch(err => {
+                document.getElementById('projects-container').innerHTML = 
+                    `<p class="col-span-full text-center text-red-500 font-bold p-10 bg-red-50 rounded-xl">Error loading projects. Please ensure your content.json is correctly formatted.</p>`;
+                console.error("Error loading JSON:", err);
+            });
     </script>
 </body>
 </html>
