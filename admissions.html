@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -17,168 +17,90 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Smiling Gurukula students with folded hands">
     <meta name="twitter:card" content="summary_large_image">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700&display=swap" rel="stylesheet">
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <style>
-        body { font-family: 'Inter', sans-serif; background-color: #fdfaf6; color: #374151; }
-        h1, h2, h3, h4 { font-family: 'Lora', serif; }
-    </style>
+    <meta name="theme-color" content="#4a1420">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Eczar:wght@500;600&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script src="/assets/site.js" defer></script>
 </head>
-<body class="antialiased">
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top"><div class="wrap">
+        <a class="brand" href="/"><img src="/images/logo.png" alt="">BVG Murbad</a>
+        <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav class="nav" id="nav">
+            <a href="/">Home</a>
+            <a href="/about.html">About Us</a>
+            <a href="/academics.html">Academics</a>
+            <a href="/projects.html">Projects</a>
+            <a href="/admissions.html" aria-current="page">Admissions</a>
+            <a class="give" href="/donate.html">Donate</a>
+        </nav>
+    </div></header>
 
-    <header class="bg-white/95 backdrop-blur-lg sticky top-0 z-50 shadow-sm border-b border-gray-100">
-        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <div class="flex items-center space-x-3">
-                <img src="/images/logo.png" alt="BVG Logo" class="h-10 w-10 md:h-12 md:w-12 rounded-full border border-teal-100">
-                <a href="/" class="text-lg md:text-xl font-bold text-gray-800 tracking-tight font-serif">BVG Murbad</a>
+    <main id="main">
+        <section class="hero">
+            <div class="words">
+                <h1>Join our Gurukula</h1>
+                <p class="lead">We welcome families who share our hopes for spiritual and academic growth.</p>
+                <div class="btns"><a class="btn gold" href="#enquiry">Send an enquiry</a></div>
             </div>
-            <nav class="hidden md:flex items-center space-x-6 lg:space-x-8 text-sm font-semibold text-gray-700">
-                <a href="/" class="hover:text-teal-600 transition">Home</a>
-                <a href="/about.html" class="hover:text-teal-600 transition">About Us</a>
-                <a href="/academics.html" class="hover:text-teal-600 transition">Academics</a>
-                <a href="/projects.html" class="hover:text-teal-600 transition">Projects</a>
-                <a href="/admissions.html" class="text-teal-600 border-b-2 border-teal-600 pb-1">Admissions</a>
-                <a href="/donate.html" class="bg-amber-500 hover:bg-amber-600 text-white py-2 px-5 rounded-full shadow-md transition">Donate</a>
-            </nav>
-            <button id="mobile-menu-btn" class="md:hidden text-gray-700 hover:text-teal-600"><i data-lucide="menu"></i></button>
-        </div>
-        <div id="mobile-nav" class="hidden bg-white border-t md:hidden flex-col p-4 space-y-4 font-medium text-gray-700 shadow-lg absolute w-full left-0">
-            <a href="/" class="hover:text-teal-600 block">Home</a>
-            <a href="/about.html" class="hover:text-teal-600 block">About Us</a>
-            <a href="/academics.html" class="hover:text-teal-600 block">Academics</a>
-            <a href="/projects.html" class="hover:text-teal-600 block">Projects</a>
-            <a href="/admissions.html" class="text-teal-600 block">Admissions</a>
-            <a href="/donate.html" class="text-amber-600 font-bold block">Donate</a>
-        </div>
-    </header>
+            <figure class="photo"><img src="/images/1000093333.jpg" alt="Students in maroon sitting together in class" fetchpriority="high"></figure>
+        </section>
 
-    <main class="py-20">
-        <div class="container mx-auto px-6 max-w-6xl">
-            <div class="text-center mb-16">
-                <h1 class="text-4xl md:text-5xl font-bold mb-4 font-serif text-gray-900">Join Our Gurukula</h1>
-                <p class="text-lg text-gray-600 max-w-2xl mx-auto">We look forward to welcoming families who share our vision for spiritual and academic growth.</p>
-            </div>
+        <section class="section"><div class="wrap two">
+            <div><h2 style="margin-bottom:1.5rem">How admission works</h2><ol class="rows steps" data-list="steps"></ol></div>
+            <div><h2 style="margin-bottom:1.5rem">What parents ask</h2><div class="rows" data-list="faqs"></div></div>
+        </div></section>
 
-            <div class="grid lg:grid-cols-3 gap-12">
-                <div class="lg:col-span-2 space-y-8">
-                    <h2 class="text-2xl font-bold text-teal-800 border-b-2 border-teal-100 pb-2">Frequently Asked Questions</h2>
-                    <div id="faq-container" class="space-y-6">
-                        </div>
-                </div>
+        <section class="section dark" id="enquiry"><div class="wrap two">
+            <div class="intro" style="margin:0"><h2>Send an admission enquiry</h2><p class="lead">Fill this in and tap the button. WhatsApp opens with your message ready to send to us.</p>
+                <p>Or call us: <span data-text="global.contact_phone">+91 9920071703 / +91 9284274077</span></p></div>
+            <form id="enquiry-form" class="form" style="color:var(--ink)">
+                <label>Your name<input name="parent" required maxlength="80" autocomplete="name"></label>
+                <label>Your town or city<input name="city" required maxlength="80" autocomplete="address-level2"></label>
+                <label>Child's age<input name="age" type="number" inputmode="numeric" min="4" max="20" required></label>
+                <label>Last class completed<input name="std" required maxlength="40" placeholder="For example, 5th Standard"></label>
+                <label class="full">Your question (optional)<textarea name="question" rows="3" maxlength="600"></textarea></label>
+                <button type="submit" class="btn full">Continue on WhatsApp</button>
+            </form>
+        </div></section>
 
-                <div class="lg:col-span-1">
-                    <div class="bg-white p-8 rounded-3xl shadow-xl border-t-8 border-amber-500 sticky top-32 text-center">
-                        <div class="bg-teal-50 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-teal-600">
-                            <i data-lucide="mail-question" class="w-8 h-8"></i>
-                        </div>
-                        <h3 class="text-2xl font-bold text-gray-900 mb-4 font-serif">Begin the Journey</h3>
-                        <p class="text-sm text-gray-600 mb-8">Reach out to us to start the admission process. We are happy to answer any questions you might have.</p>
-                        
-                        <a href="https://wa.me/919920071703" target="_blank" class="w-full bg-green-500 hover:bg-green-600 text-white font-bold py-4 px-6 rounded-xl flex items-center justify-center transition shadow-md mb-4">
-                            <i data-lucide="message-circle" class="mr-2"></i> WhatsApp Inquiry
-                        </a>
-                        <p class="text-xs text-gray-400 mt-4">Or call us directly at <br> <span id="contact-p" class="font-bold text-gray-600"></span></p>
-                    </div>
-                </div>
-            </div>
-            <section id="enquiry" class="mt-16 bg-white p-6 md:p-10 rounded-3xl shadow-xl border-t-8 border-teal-600 scroll-mt-28">
-                <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2">Send an Admission Enquiry</h2>
-                <p class="text-gray-600 mb-8">Fill this in and tap the button. WhatsApp opens with your message ready to send to us.</p>
-                <form id="enquiry-form" class="grid md:grid-cols-2 gap-6">
-                    <label class="block text-sm font-semibold text-gray-700 space-y-2"><span>Your name</span><input name="parent" required maxlength="80" autocomplete="name" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-base text-gray-900 bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"></label>
-                    <label class="block text-sm font-semibold text-gray-700 space-y-2"><span>Your town or city</span><input name="city" required maxlength="80" autocomplete="address-level2" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-base text-gray-900 bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"></label>
-                    <label class="block text-sm font-semibold text-gray-700 space-y-2"><span>Child's age</span><input name="age" type="number" inputmode="numeric" min="4" max="20" required class="w-full border border-gray-300 rounded-lg px-4 py-3 text-base text-gray-900 bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"></label>
-                    <label class="block text-sm font-semibold text-gray-700 space-y-2"><span>Last class completed</span><input name="std" required maxlength="40" placeholder="For example, 5th Standard" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-base text-gray-900 bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"></label>
-                    <label class="block text-sm font-semibold text-gray-700 space-y-2 md:col-span-2"><span>Your question (optional)</span><textarea name="question" rows="3" maxlength="600" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-base text-gray-900 bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"></textarea></label>
-                    <button type="submit" class="md:col-span-2 bg-green-700 hover:bg-green-800 text-white font-bold py-4 px-6 rounded-xl transition shadow-md">Continue on WhatsApp</button>
-                </form>
-            </section>
-
-            <section id="visit" class="mt-16 scroll-mt-28">
-                <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2">Find Us</h2>
-                <p class="text-gray-600 mb-6">Sakurli Village, Mhasa, Murbad, Maharashtra 421401. Please call before you visit.</p>
-                <iframe title="Map of Sakurli village, Murbad" src="https://www.google.com/maps?q=Sakurli%2C%20Murbad%2C%20Maharashtra%20421401&z=13&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="w-full h-80 rounded-3xl shadow-lg border-0 bg-gray-200"></iframe>
-                <a href="https://www.google.com/maps/search/?api=1&query=Bhaktivedanta%20Vidyabhavan%20Gurukul%20Sakurli%20Murbad%20Maharashtra%20421401" target="_blank" rel="noopener" class="inline-block mt-4 font-bold text-teal-700 hover:text-teal-900">Open in Google Maps</a>
-            </section>
-        </div>
+        <section class="section" id="visit"><div class="wrap">
+            <h2 style="margin-bottom:.75rem">Find us</h2>
+            <p class="soft">Sakurli Village, Mhasa, Murbad, Maharashtra 421401. Please call before you visit.</p>
+            <iframe title="Map of Sakurli village, Murbad" src="https://www.google.com/maps?q=Sakurli%2C%20Murbad%2C%20Maharashtra%20421401&z=13&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="map"></iframe>
+            <a class="more" href="https://www.google.com/maps/search/?api=1&query=Bhaktivedanta%20Vidyabhavan%20Gurukul%20Sakurli%20Murbad%20Maharashtra%20421401" target="_blank" rel="noopener">Open in Google Maps</a>
+        </div></section>
     </main>
 
-    <footer class="bg-gray-900 text-white pt-16 pb-8 border-t-4 border-amber-500">
-        <div class="container mx-auto px-6 grid md:grid-cols-3 gap-12 border-b border-gray-800 pb-10">
+    <footer class="foot"><div class="wrap">
+        <div class="cols">
             <div>
-                <div class="flex items-center space-x-3 mb-6">
-                    <img src="/images/logo.png" class="h-10 w-10 rounded-full bg-white p-0.5">
-                    <h3 class="text-amber-400 font-bold text-xl font-serif tracking-wide">BVG Murbad</h3>
-                </div>
-                <p id="f-addr" class="text-gray-400 text-sm leading-relaxed mb-6"></p>
-                <div class="flex space-x-4">
-                    <a id="f-fb" href="#" aria-label="Facebook" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" /></svg></a>
-                    <a id="f-ig" href="#" aria-label="Instagram" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></svg></a>
-                    <a id="f-yt" href="#" aria-label="YouTube" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" /><path d="m10 15 5-3-5-3z" /></svg></a>
+                <a class="brand" href="/"><img src="/images/logo.png" alt="">BVG Murbad</a>
+                <p data-text="global.footer_address">Bhaktivedanta Vidyabhavan Gurukul, Sakurli Village, Mhasa, Murbad, Maharashtra - 421401</p>
+                <div class="social">
+                    <a data-href="global.facebook_link" href="https://www.facebook.com/share/1Ys7H3f4t6/" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" /></svg></a>
+                    <a data-href="global.instagram_link" href="https://www.instagram.com/bvgmurbad" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></svg></a>
+                    <a data-href="global.youtube_link" href="https://youtube.com/@bhaktivedantavidyabhavan-i9q" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" /><path d="m10 15 5-3-5-3z" /></svg></a>
                 </div>
             </div>
             <div>
-                <h3 class="text-white font-bold text-lg mb-6 font-serif">Quick Links</h3>
-                <div class="grid grid-cols-2 gap-4 text-sm text-gray-400">
-                    <a href="/" class="hover:text-amber-400 transition">Home</a>
-                    <a href="/about.html" class="hover:text-amber-400 transition">Our Story</a>
-                    <a href="/academics.html" class="hover:text-amber-400 transition">Curriculum</a>
-                    <a href="/projects.html" class="hover:text-amber-400 transition">Projects & Seva</a>
-                    <a href="/admissions.html" class="hover:text-amber-400 transition">Admissions</a>
-                    <a href="/donate.html" class="hover:text-amber-400 transition">Support Us</a>
-                </div>
+                <h2>Explore</h2>
+                <ul>
+                    <li><a href="/">Home</a></li><li><a href="/about.html">Our Story</a></li>
+                    <li><a href="/academics.html">Curriculum</a></li><li><a href="/projects.html">Projects &amp; Seva</a></li>
+                    <li><a href="/admissions.html">Admissions</a></li><li><a href="/donate.html">Donate</a></li>
+                </ul>
             </div>
             <div>
-                <h3 class="text-white font-bold text-lg mb-6 font-serif">Contact Us</h3>
-                <div class="flex items-start space-x-3 text-gray-400 text-sm mb-4">
-                    <i data-lucide="phone" class="w-5 h-5 text-teal-500 mt-0.5"></i>
-                    <p id="f-phone"></p>
-                </div>
+                <h2>Contact Us</h2>
+                <p data-text="global.contact_phone">+91 9920071703 / +91 9284274077</p>
+                <a href="/admissions.html#visit">Map and directions</a>
             </div>
         </div>
-        <p class="text-center text-gray-500 text-xs mt-8">&copy; 2026 Bhaktivedanta Vidyabhavan Gurukula. All Rights Reserved.</p>
-        <p class="text-center text-gray-500 text-xs mt-2">Website by Harsh Sharma</p>
-    </footer>
-
-    <script>
-        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
-            const nav = document.getElementById('mobile-nav');
-            nav.classList.toggle('hidden');
-            nav.classList.toggle('flex');
-        });
-
-        document.getElementById('enquiry-form').addEventListener('submit', event => {
-            event.preventDefault();
-            const f = new FormData(event.target);
-            const lines = ['Hare Krishna! I would like to ask about admission.', '',
-                'Name: ' + f.get('parent'), 'Town or city: ' + f.get('city'),
-                "Child's age: " + f.get('age'), 'Last class completed: ' + f.get('std')];
-            if (f.get('question').trim()) lines.push('Question: ' + f.get('question').trim());
-            window.location.href = 'https://wa.me/919920071703?text=' + encodeURIComponent(lines.join('\n'));
-        });
-
-        fetch('/_data/content.json').then(res => res.json()).then(data => {
-            const faqContainer = document.getElementById('faq-container');
-            data.admissions.faqs.forEach(faq => {
-                faqContainer.innerHTML += `
-                    <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-gray-100 border-l-4 border-teal-600">
-                        <h3 class="font-bold text-xl text-gray-900 mb-3">${faq.q}</h3>
-                        <p class="text-gray-600 leading-relaxed">${faq.a}</p>
-                    </div>
-                `;
-            });
-
-            document.getElementById('contact-p').innerText = data.global.contact_phone;
-            
-            // Footer
-            document.getElementById('f-addr').innerText = data.global.footer_address;
-            document.getElementById('f-phone').innerText = data.global.contact_phone;
-            document.getElementById('f-fb').href = data.global.facebook_link;
-            document.getElementById('f-ig').href = data.global.instagram_link;
-            document.getElementById('f-yt').href = data.global.youtube_link;
-            lucide.createIcons();
-        });
-    </script>
+        <p class="end">&copy; 2026 Bhaktivedanta Vidyabhavan Gurukula. All Rights Reserved.<br>Website by Harsh Sharma</p>
+    </div></footer>
 </body>
 </html>

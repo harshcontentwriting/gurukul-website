@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -17,221 +17,106 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Smiling Gurukula students with folded hands">
     <meta name="twitter:card" content="summary_large_image">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700&display=swap" rel="stylesheet">
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <style>
-        body { font-family: 'Inter', sans-serif; background-color: #fdfaf6; color: #374151; }
-        h1, h2, h3, h4 { font-family: 'Lora', serif; }
-        .hero-section { background-size: cover; background-position: center; background-attachment: fixed; }
-        .feature-card:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); transition: all 0.3s ease; }
-    </style>
+    <meta name="theme-color" content="#4a1420">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Eczar:wght@500;600&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script src="/assets/site.js" defer></script>
 </head>
-<body class="antialiased">
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top"><div class="wrap">
+        <a class="brand" href="/"><img src="/images/logo.png" alt="">BVG Murbad</a>
+        <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav class="nav" id="nav">
+            <a href="/" aria-current="page">Home</a>
+            <a href="/about.html">About Us</a>
+            <a href="/academics.html">Academics</a>
+            <a href="/projects.html">Projects</a>
+            <a href="/admissions.html">Admissions</a>
+            <a class="give" href="/donate.html">Donate</a>
+        </nav>
+    </div></header>
 
-    <header class="bg-white/95 backdrop-blur-lg sticky top-0 z-50 shadow-sm border-b border-gray-100">
-        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <div class="flex items-center space-x-3">
-                <img src="/images/logo.png" alt="BVG Logo" class="h-10 w-10 md:h-12 md:w-12 rounded-full border border-teal-100">
-                <a href="/" class="text-lg md:text-xl font-bold text-gray-800 tracking-tight font-serif">BVG Murbad</a>
+    <main id="main">
+        <section class="hero tall">
+            <div class="words">
+                <h1 data-text="homepage.hero_headline">Nurturing Devotees. Building Community.</h1>
+                <p class="lead" data-text="homepage.hero_subheadline">Reviving the sacred tradition of Daiva Varṇāśrama Dharma under the guidance of our spiritual masters.</p>
+                <div class="btns"><a class="btn gold" href="/admissions.html#enquiry">Ask about admission</a><a class="btn line" href="/donate.html">Support our seva</a></div>
             </div>
-            <nav class="hidden md:flex items-center space-x-6 lg:space-x-8 text-sm font-semibold text-gray-700">
-                <a href="/" class="text-teal-600 border-b-2 border-teal-600 pb-1">Home</a>
-                <a href="/about.html" class="hover:text-teal-600 transition">About Us</a>
-                <a href="/academics.html" class="hover:text-teal-600 transition">Academics</a>
-                <a href="/projects.html" class="hover:text-teal-600 transition">Projects</a>
-                <a href="/admissions.html" class="hover:text-teal-600 transition">Admissions</a>
-                <a href="/donate.html" class="bg-amber-500 hover:bg-amber-600 text-white py-2 px-5 rounded-full shadow-md transition">Donate</a>
-            </nav>
-            <button id="mobile-menu-btn" class="md:hidden text-gray-700 hover:text-teal-600"><i data-lucide="menu"></i></button>
+            <figure class="photo"><img src="/images/img-20241207-wa0025.jpg" data-src="homepage.hero_image" alt="Smiling students in saffron shirts with folded hands beside a stream" fetchpriority="high" style="object-position:45% 80%"></figure>
+        </section>
+
+        <section class="section"><div class="wrap">
+            <div class="intro"><h2>Learn, worship, serve</h2>
+                <p class="lead soft">Three words shape life at our Gurukula. Tuition is free, and donors make that possible.</p></div>
+            <div class="three">
+                <div><figure><img src="/images/img-20250719-wa0029.jpg" alt="Students reading on a wooden platform in a tree" loading="lazy" style="object-position:50% 60%"></figure>
+                    <span class="deva" lang="sa">शिक्षा</span><h3>Shiksha, learning</h3><p class="soft">Vedic scriptures taught alongside the modern MSBOS/NIOS curriculum.</p></div>
+                <div><figure><img src="/images/whatsapp-image-2025-06-15-at-12.30.39-pm.jpeg" alt="Students standing together with folded hands" loading="lazy" style="object-position:45% 50%"></figure>
+                    <span class="deva" lang="sa">साधना</span><h3>Sadhana, daily practice</h3><p class="soft">Arati, chanting and shlokas, every morning and evening.</p></div>
+                <div><figure><img src="/images/img-20250315-wa0008.jpg" alt="Students working in a freshly ploughed red field" loading="lazy"></figure>
+                    <span class="deva" lang="sa">सेवा</span><h3>Seva, service</h3><p class="soft">Cow care and organic farming, for self-reliance and reverence for nature.</p></div>
+            </div>
+        </div></section>
+
+        <div class="day" id="day">
+            <div class="open"><h2>One day at the Gurukula</h2><p class="lead">Follow our students from the dark before sunrise to the evening lamps.</p></div>
+            <div data-list="day"></div>
         </div>
-        <div id="mobile-nav" class="hidden bg-white border-t md:hidden flex-col p-4 space-y-4 font-medium text-gray-700 shadow-lg absolute w-full left-0">
-            <a href="/" class="text-teal-600 block">Home</a>
-            <a href="/about.html" class="hover:text-teal-600 block">About Us</a>
-            <a href="/academics.html" class="hover:text-teal-600 block">Academics</a>
-            <a href="/projects.html" class="hover:text-teal-600 block">Projects</a>
-            <a href="/admissions.html" class="hover:text-teal-600 block">Admissions</a>
-            <a href="/donate.html" class="text-amber-600 font-bold block">Donate</a>
-        </div>
-    </header>
 
-    <main>
-        <section id="hero-bg" class="hero-section text-white py-32 md:py-48 relative overflow-hidden text-center">
-            <div class="absolute inset-0 bg-black/60 bg-blend-overlay"></div>
-            <div class="container mx-auto px-6 relative z-10">
-                <h1 id="hero-headline" class="text-4xl md:text-6xl font-bold mb-6 font-serif leading-tight">Nurturing Devotees. Building Community.</h1>
-                <p id="hero-subheadline" class="text-xl md:text-2xl font-light max-w-4xl mx-auto mb-10 text-gray-200">Reviving the sacred tradition of Daiva Varṇāśrama Dharma under the guidance of our spiritual masters.</p>
-                <div class="flex flex-col sm:flex-row justify-center gap-4">
-                    <a href="/admissions.html" class="bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold py-3 px-8 rounded-full shadow-xl text-lg transition">Admissions Inquiry</a>
-                    <a href="/donate.html" class="bg-transparent border-2 border-white hover:bg-white hover:text-teal-900 text-white font-bold py-3 px-8 rounded-full shadow-xl text-lg transition">Support Our Seva</a>
-                </div>
+        <section class="section white"><div class="wrap pair">
+            <figure><img src="/images/prabhupada.jpeg" alt="Srila Prabhupada smiling" loading="lazy"></figure>
+            <div class="text">
+                <blockquote>“The Gurukula is the most important part of our society.”<cite>Srila Prabhupada</cite></blockquote>
+                <p class="soft" data-text="about.full_story">Here in Sakurli, a village in Murbad, we are reviving this tradition by giving students a place to grow in harmony with nature and Krishna. Our mission is to raise young people who can lead society with character, competence and compassion.</p>
+                <a class="more" href="/about.html">Read our story</a>
             </div>
-        </section>
+        </div></section>
 
-        <section class="py-16 bg-white relative -mt-10 z-20">
-            <div class="container mx-auto px-6">
-                <div class="grid md:grid-cols-3 gap-8 text-center max-w-5xl mx-auto">
-                    <div class="feature-card bg-white p-8 rounded-2xl shadow-xl border-t-4 border-teal-600">
-                        <div class="bg-teal-50 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
-                            <i data-lucide="book-open" class="w-8 h-8 text-teal-600"></i>
-                        </div>
-                        <h3 class="text-xl font-bold mb-2 text-gray-800">Balanced Academics</h3>
-                        <p class="text-gray-600 text-sm">Vedic scriptures taught alongside the modern MSBOS/NIOS curriculum for holistic growth.</p>
-                    </div>
-                    <div class="feature-card bg-white p-8 rounded-2xl shadow-xl border-t-4 border-amber-500">
-                        <div class="bg-amber-50 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
-                            <i data-lucide="leaf" class="w-8 h-8 text-amber-500"></i>
-                        </div>
-                        <h3 class="text-xl font-bold mb-2 text-gray-800">Gau Seva & Krishi</h3>
-                        <p class="text-gray-600 text-sm">Cow care and organic farming fostering self-reliance and deep reverence for nature.</p>
-                    </div>
-                    <div class="feature-card bg-white p-8 rounded-2xl shadow-xl border-t-4 border-teal-600">
-                        <div class="bg-teal-50 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
-                            <i data-lucide="heart-handshake" class="w-8 h-8 text-teal-600"></i>
-                        </div>
-                        <h3 class="text-xl font-bold mb-2 text-gray-800">No Tuition Fees</h3>
-                        <p class="text-gray-600 text-sm">True education is offered freely. We rely entirely on the voluntary support of our generous donors.</p>
-                    </div>
-                </div>
+        <section class="section leaf"><div class="wrap pair flip">
+            <figure><img src="/images/img-20241215-wa0005.jpg" alt="Two smiling students cutting vegetables for the kitchen" loading="lazy"></figure>
+            <div class="text">
+                <h2>₹501 gives prasadam to every student for a day</h2>
+                <p class="lead">Education here is offered freely. We rely on the voluntary support of our donors.</p>
+                <a class="btn gold" href="/donate.html">Give a day of prasadam</a>
             </div>
-        </section>
+        </div></section>
 
-        <section class="py-20 bg-gray-50 border-y border-gray-200">
-            <div class="container mx-auto px-6 flex flex-col lg:flex-row items-center gap-16">
-                <div class="lg:w-1/2">
-                    <p class="text-sm uppercase tracking-widest text-teal-600 font-bold mb-2">Our Foundation</p>
-                    <h2 class="text-3xl md:text-4xl font-bold mb-6 text-gray-800 font-serif">A Vision for Global Transformation</h2>
-                    <p class="text-gray-600 leading-relaxed mb-6 text-lg italic border-l-4 border-amber-500 pl-4">
-                        "The Gurukula is the most important part of our society." <br>— Srila Prabhupada
-                    </p>
-                    <p id="h-story" class="text-gray-600 leading-relaxed mb-8"></p>
-                    <a href="/about.html" class="inline-flex items-center text-teal-700 font-bold hover:text-teal-900 transition">
-                        Read Our Full Story <i data-lucide="arrow-right" class="w-5 h-5 ml-2"></i>
-                    </a>
-                </div>
-                <div class="lg:w-1/2">
-                    <div class="relative">
-                        <div class="absolute inset-0 bg-teal-600 rounded-3xl transform translate-x-4 translate-y-4 opacity-20"></div>
-                        <img src="/images/whatsapp-image-2025-06-15-at-12.30.44-pm.jpeg" alt="Green landscape and hills around BVG Murbad" class="relative rounded-3xl shadow-2xl object-cover w-full h-[400px]">
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="py-20 bg-white">
-            <div class="container mx-auto px-6">
-                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800 font-serif">Glimpses of Gurukula</h2>
-                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
-                    <img src="/images/1000075158.jpg" alt="Students listening to a class" class="h-48 md:h-64 w-full object-cover rounded-2xl shadow-md hover:opacity-90 hover:scale-[1.02] transition duration-300">
-                    <img src="/images/whatsapp-image-2025-06-15-at-12.30.38-pm-2-.jpeg" alt="Students sitting together near the cows" class="h-48 md:h-64 w-full object-cover rounded-2xl shadow-md hover:opacity-90 hover:scale-[1.02] transition duration-300">
-                    <img src="/images/img-20250315-wa0014.jpg" alt="Student offering arati to the Deities" class="h-48 md:h-64 w-full object-cover rounded-2xl shadow-md hover:opacity-90 hover:scale-[1.02] transition duration-300">
-                    <img src="/images/img-20250315-wa0008.jpg" alt="Students working in the farm field" class="h-48 md:h-64 w-full object-cover rounded-2xl shadow-md hover:opacity-90 hover:scale-[1.02] transition duration-300">
-                </div>
-            </div>
-        </section>
-
-        <section class="py-20 bg-teal-900 text-white">
-            <div class="container mx-auto px-6">
-                <div class="text-center mb-12">
-                    <h2 class="text-3xl md:text-4xl font-bold mb-4 font-serif">A Snapshot of Daily Life</h2>
-                    <p class="text-teal-100 max-w-2xl mx-auto">Our days are structured to balance spiritual discipline with academic rigor.</p>
-                </div>
-                <div id="snapshot-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
-                    </div>
-                <div class="text-center mt-12">
-                    <a href="/academics.html" class="inline-block border-2 border-amber-500 text-amber-400 hover:bg-amber-500 hover:text-gray-900 font-bold py-3 px-8 rounded-full transition">View Full Schedule</a>
-                </div>
-            </div>
-        </section>
-
-        <section class="py-16 bg-amber-500 text-center">
-            <div class="container mx-auto px-6">
-                <h2 class="text-3xl font-bold text-gray-900 mb-6 font-serif">Be a Part of Our Sacred Mission</h2>
-                <div class="flex flex-col sm:flex-row justify-center gap-4">
-                    <a href="/admissions.html" class="bg-gray-900 text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-gray-800 transition">Enroll Your Child</a>
-                    <a href="/donate.html" class="bg-white text-gray-900 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-gray-100 transition">Sponsor Our Seva</a>
-                </div>
-            </div>
-        </section>
+        <section class="marigold section"><div class="wrap close">
+            <div class="intro" style="margin:0"><h2>Come and see if this is right for your child</h2><p class="lead">Every new student begins with a 7-day trial.</p></div>
+            <div class="btns"><a class="btn" href="/admissions.html#enquiry">Ask about admission</a><a class="btn line" href="/donate.html">Support our seva</a></div>
+        </div></section>
     </main>
 
-    <footer class="bg-gray-900 text-white pt-16 pb-8 border-t-4 border-gray-800">
-        <div class="container mx-auto px-6 grid md:grid-cols-3 gap-12 border-b border-gray-800 pb-10">
+    <footer class="foot"><div class="wrap">
+        <div class="cols">
             <div>
-                <div class="flex items-center space-x-3 mb-6">
-                    <img src="/images/logo.png" class="h-10 w-10 rounded-full bg-white p-0.5">
-                    <h3 class="text-amber-400 font-bold text-xl font-serif tracking-wide">BVG Murbad</h3>
-                </div>
-                <p id="f-addr" class="text-gray-400 text-sm leading-relaxed mb-6"></p>
-                <div class="flex space-x-4">
-                    <a id="f-fb" href="#" aria-label="Facebook" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" /></svg></a>
-                    <a id="f-ig" href="#" aria-label="Instagram" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></svg></a>
-                    <a id="f-yt" href="#" aria-label="YouTube" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" /><path d="m10 15 5-3-5-3z" /></svg></a>
+                <a class="brand" href="/"><img src="/images/logo.png" alt="">BVG Murbad</a>
+                <p data-text="global.footer_address">Bhaktivedanta Vidyabhavan Gurukul, Sakurli Village, Mhasa, Murbad, Maharashtra - 421401</p>
+                <div class="social">
+                    <a data-href="global.facebook_link" href="https://www.facebook.com/share/1Ys7H3f4t6/" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" /></svg></a>
+                    <a data-href="global.instagram_link" href="https://www.instagram.com/bvgmurbad" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></svg></a>
+                    <a data-href="global.youtube_link" href="https://youtube.com/@bhaktivedantavidyabhavan-i9q" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" /><path d="m10 15 5-3-5-3z" /></svg></a>
                 </div>
             </div>
             <div>
-                <h3 class="text-white font-bold text-lg mb-6 font-serif">Quick Links</h3>
-                <div class="grid grid-cols-2 gap-4 text-sm text-gray-400">
-                    <a href="/" class="hover:text-amber-400 transition">Home</a>
-                    <a href="/about.html" class="hover:text-amber-400 transition">Our Story</a>
-                    <a href="/academics.html" class="hover:text-amber-400 transition">Curriculum</a>
-                    <a href="/projects.html" class="hover:text-amber-400 transition">Projects & Seva</a>
-                    <a href="/admissions.html" class="hover:text-amber-400 transition">Admissions</a>
-                    <a href="/donate.html" class="hover:text-amber-400 transition">Support Us</a>
-                </div>
+                <h2>Explore</h2>
+                <ul>
+                    <li><a href="/">Home</a></li><li><a href="/about.html">Our Story</a></li>
+                    <li><a href="/academics.html">Curriculum</a></li><li><a href="/projects.html">Projects &amp; Seva</a></li>
+                    <li><a href="/admissions.html">Admissions</a></li><li><a href="/donate.html">Donate</a></li>
+                </ul>
             </div>
             <div>
-                <h3 class="text-white font-bold text-lg mb-6 font-serif">Contact Us</h3>
-                <div class="flex items-start space-x-3 text-gray-400 text-sm mb-4">
-                    <i data-lucide="phone" class="w-5 h-5 text-teal-500 mt-0.5"></i>
-                    <p id="f-phone"></p>
-                </div>
+                <h2>Contact Us</h2>
+                <p data-text="global.contact_phone">+91 9920071703 / +91 9284274077</p>
+                <a href="/admissions.html#visit">Map and directions</a>
             </div>
         </div>
-        <p class="text-center text-gray-500 text-xs mt-8">&copy; 2026 Bhaktivedanta Vidyabhavan Gurukula. All Rights Reserved.</p>
-        <p class="text-center text-gray-500 text-xs mt-2">Website by Harsh Sharma</p>
-    </footer>
-
-    <script>
-        // Mobile Menu Logic
-        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
-            const nav = document.getElementById('mobile-nav');
-            nav.classList.toggle('hidden');
-            nav.classList.toggle('flex');
-        });
-
-        // Fetch Data
-        fetch('/_data/content.json')
-            .then(res => res.json())
-            .then(data => {
-                // Hero & Story
-                document.getElementById('hero-headline').innerText = data.homepage.hero_headline;
-                document.getElementById('hero-subheadline').innerText = data.homepage.hero_subheadline;
-                document.getElementById('hero-bg').style.backgroundImage = `url('${data.homepage.hero_image}')`;
-                
-                // Truncate story for homepage
-                const story = data.about.full_story;
-                document.getElementById('h-story').innerText = story.length > 250 ? story.substring(0, 250) + "..." : story;
-
-                // Daily Snapshot
-                const snapshotItems = data.academics.daily_schedule.slice(0, 4);
-                document.getElementById('snapshot-grid').innerHTML = snapshotItems.map(item => `
-                    <div class="bg-white/10 p-6 rounded-2xl border border-white/20 backdrop-blur-sm text-center">
-                        <h4 class="text-2xl font-bold text-amber-400 mb-2">${item.time}</h4>
-                        <p class="text-teal-50">${item.activity}</p>
-                    </div>
-                `).join('');
-
-                // Footer
-                document.getElementById('f-addr').innerText = data.global.footer_address;
-                document.getElementById('f-phone').innerText = data.global.contact_phone;
-                document.getElementById('f-fb').href = data.global.facebook_link;
-                document.getElementById('f-ig').href = data.global.instagram_link;
-                document.getElementById('f-yt').href = data.global.youtube_link;
-                
-                lucide.createIcons();
-            })
-            .catch(err => console.error("Error loading JSON:", err));
-    </script>
+        <p class="end">&copy; 2026 Bhaktivedanta Vidyabhavan Gurukula. All Rights Reserved.<br>Website by Harsh Sharma</p>
+    </div></footer>
 </body>
 </html>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -17,206 +17,92 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Smiling Gurukula students with folded hands">
     <meta name="twitter:card" content="summary_large_image">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700&display=swap" rel="stylesheet">
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <style>
-        body { font-family: 'Inter', sans-serif; background-color: #fdfaf6; color: #374151; }
-        h1, h2, h3, h4 { font-family: 'Lora', serif; }
-        .timeline-item { position: relative; padding-left: 2.5rem; padding-bottom: 2.5rem; }
-        .timeline-dot { position: absolute; left: 0; top: 0.25rem; height: 1rem; width: 1rem; background-color: #0D9488; border-radius: 9999px; border: 3px solid #ccfbf1; }
-        .timeline-line { position: absolute; left: 0.45rem; top: 1rem; bottom: 0; width: 2px; background-color: #E5E7EB; }
-        .timeline-item:last-child .timeline-line { display: none; }
-    </style>
+    <meta name="theme-color" content="#4a1420">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Eczar:wght@500;600&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script src="/assets/site.js" defer></script>
 </head>
-<body class="antialiased">
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top"><div class="wrap">
+        <a class="brand" href="/"><img src="/images/logo.png" alt="">BVG Murbad</a>
+        <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav class="nav" id="nav">
+            <a href="/">Home</a>
+            <a href="/about.html">About Us</a>
+            <a href="/academics.html" aria-current="page">Academics</a>
+            <a href="/projects.html">Projects</a>
+            <a href="/admissions.html">Admissions</a>
+            <a class="give" href="/donate.html">Donate</a>
+        </nav>
+    </div></header>
 
-    <header class="bg-white/95 backdrop-blur-lg sticky top-0 z-50 shadow-sm border-b border-gray-100">
-        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <div class="flex items-center space-x-3">
-                <img src="/images/logo.png" alt="BVG Logo" class="h-10 w-10 md:h-12 md:w-12 rounded-full border border-teal-100">
-                <a href="/" class="text-lg md:text-xl font-bold text-gray-800 tracking-tight font-serif">BVG Murbad</a>
+    <main id="main">
+        <section class="hero">
+            <div class="words">
+                <h1>Scripture, school subjects and soil</h1>
+                <p class="lead">Our students study for recognised exams, learn scripture by heart, and work with their hands.</p>
             </div>
-            <nav class="hidden md:flex items-center space-x-6 lg:space-x-8 text-sm font-semibold text-gray-700">
-                <a href="/" class="hover:text-teal-600 transition">Home</a>
-                <a href="/about.html" class="hover:text-teal-600 transition">About Us</a>
-                <a href="/academics.html" class="text-teal-600 border-b-2 border-teal-600 pb-1">Academics</a>
-                <a href="/projects.html" class="hover:text-teal-600 transition">Projects</a>
-                <a href="/admissions.html" class="hover:text-teal-600 transition">Admissions</a>
-                <a href="/donate.html" class="bg-amber-500 hover:bg-amber-600 text-white py-2 px-5 rounded-full shadow-md transition">Donate</a>
-            </nav>
-            <button id="mobile-menu-btn" class="md:hidden text-gray-700 hover:text-teal-600"><i data-lucide="menu"></i></button>
-        </div>
-        <div id="mobile-nav" class="hidden bg-white border-t md:hidden flex-col p-4 space-y-4 font-medium text-gray-700 shadow-lg absolute w-full left-0">
-            <a href="/" class="hover:text-teal-600 block">Home</a>
-            <a href="/about.html" class="hover:text-teal-600 block">About Us</a>
-            <a href="/academics.html" class="text-teal-600 block">Academics</a>
-            <a href="/projects.html" class="hover:text-teal-600 block">Projects</a>
-            <a href="/admissions.html" class="hover:text-teal-600 block">Admissions</a>
-            <a href="/donate.html" class="text-amber-600 font-bold block">Donate</a>
-        </div>
-    </header>
-
-    <main>
-        <section class="bg-teal-900 text-white py-20 md:py-28 text-center relative overflow-hidden">
-            <div class="absolute inset-0 bg-black/20"></div>
-            <div class="container mx-auto px-6 relative z-10">
-                <p class="text-sm uppercase tracking-widest text-teal-300 font-semibold mb-3">Students at Gurukula</p>
-                <h1 id="aca-title" class="text-4xl md:text-5xl font-bold mb-4">Our Philosophy & Curriculum</h1>
-                <p id="aca-sub" class="text-lg md:text-xl text-teal-50 max-w-3xl mx-auto">Discover our unique approach to education, cultivating character, competence, and a lifelong commitment to spiritual values.</p>
-            </div>
+            <figure class="photo"><img src="/images/whatsapp-image-2025-06-15-at-12.30.41-pm.jpeg" alt="Students writing and drawing together on a mat outdoors" fetchpriority="high"></figure>
         </section>
 
-        <section class="py-20 bg-white">
-            <div class="container mx-auto px-6">
-                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800">Our Guiding Vision</h2>
-                <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
-                    <div class="bg-gray-50 p-8 rounded-2xl shadow-md border-t-4 border-amber-500 text-center hover:-translate-y-1 transition duration-300">
-                        <div class="bg-amber-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
-                            <i data-lucide="heart" class="w-8 h-8 text-amber-600"></i>
-                        </div>
-                        <h3 class="text-xl font-bold mb-3 text-gray-800">Compassionate Character</h3>
-                        <p class="text-gray-600 text-sm leading-relaxed">Education should be available to all, devoid of forceful cost, developing selfless and compassionate individuals.</p>
-                    </div>
-                    <div class="bg-gray-50 p-8 rounded-2xl shadow-md border-t-4 border-amber-500 text-center hover:-translate-y-1 transition duration-300">
-                        <div class="bg-amber-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
-                            <i data-lucide="users" class="w-8 h-8 text-amber-600"></i>
-                        </div>
-                        <h3 class="text-xl font-bold mb-3 text-gray-800">Sense of Duty</h3>
-                        <p class="text-gray-600 text-sm leading-relaxed">Education must impart a profound sense of duty towards elders, family, and benefit human society at large.</p>
-                    </div>
-                    <div class="bg-gray-50 p-8 rounded-2xl shadow-md border-t-4 border-amber-500 text-center hover:-translate-y-1 transition duration-300">
-                        <div class="bg-amber-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
-                            <i data-lucide="eye" class="w-8 h-8 text-amber-600"></i>
-                        </div>
-                        <h3 class="text-xl font-bold mb-3 text-gray-800">Equal Vision</h3>
-                        <p class="text-gray-600 text-sm leading-relaxed">True education fosters a character who sees every living being with equal vision and spiritual understanding.</p>
-                    </div>
-                </div>
+        <section class="section"><div class="wrap">
+            <div class="intro"><h2>What students learn</h2></div>
+            <div class="three">
+                <div><figure><img src="/images/1000093333.jpg" alt="Students in maroon listening in class" loading="lazy"></figure><h3>Spiritual studies</h3><p class="soft" data-text="academics.spiritual_text">Daily Sadhana includes Mangala Arati, Tulasi Puja, Chanting, and Shloka memorization with meanings. We study Bhagavad-gita As It Is, Srimad Bhagavatam, and Ramayana.</p></div>
+                <div><figure><img src="/images/1000093306.jpg" alt="Students watching a lesson on a screen" loading="lazy"></figure><h3>Modern knowledge</h3><p class="soft" data-text="academics.academic_text">We follow the State Board Curriculum (MSBOS/NIOS) with regular assessments, spoken English development, and guided reading sessions in our library.</p></div>
+                <div><figure><img src="/images/1000074542.jpg" alt="Students preparing a field" loading="lazy"></figure><h3>Practical skills</h3><p class="soft" data-text="academics.skills_text">Students engage in Gauseva, organic farming, traditional Indian games like Kho-Kho and Kabaddi, yoga, and leadership training.</p></div>
             </div>
-        </section>
+        </div></section>
 
-        <section class="py-20 bg-gray-50 border-y border-gray-200">
-            <div class="container mx-auto px-6">
-                <div class="text-center max-w-3xl mx-auto mb-16">
-                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">A Balanced Curriculum</h2>
-                    <p class="text-gray-600">Integrating timeless spiritual wisdom with modern academic knowledge and practical life skills.</p>
-                </div>
-                
-                <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-                    <div class="bg-white p-8 rounded-2xl shadow-lg border-b-4 border-teal-600">
-                        <div class="flex items-center mb-4 text-teal-700">
-                            <i data-lucide="book-open" class="w-6 h-6 mr-3"></i>
-                            <h3 class="text-xl font-bold">Spiritual Studies</h3>
-                        </div>
-                        <p id="spirit-text" class="text-gray-600 text-sm leading-relaxed"></p>
-                    </div>
-                    <div class="bg-white p-8 rounded-2xl shadow-lg border-b-4 border-teal-600">
-                        <div class="flex items-center mb-4 text-teal-700">
-                            <i data-lucide="graduation-cap" class="w-6 h-6 mr-3"></i>
-                            <h3 class="text-xl font-bold">Modern Knowledge</h3>
-                        </div>
-                        <p id="modern-text" class="text-gray-600 text-sm leading-relaxed"></p>
-                    </div>
-                    <div class="bg-white p-8 rounded-2xl shadow-lg border-b-4 border-teal-600">
-                        <div class="flex items-center mb-4 text-teal-700">
-                            <i data-lucide="sprout" class="w-6 h-6 mr-3"></i>
-                            <h3 class="text-xl font-bold">Practical Skills</h3>
-                        </div>
-                        <p id="skills-text" class="text-gray-600 text-sm leading-relaxed"></p>
-                    </div>
-                </div>
-            </div>
-        </section>
+        <section class="section white"><div class="wrap two">
+            <div class="intro" style="margin:0"><h2>The daily timetable</h2><p class="soft">Each day balances worship, study and work outdoors.</p><a class="more" href="/#day">See the day in pictures</a></div>
+            <ul class="rows times" data-list="times"></ul>
+        </div></section>
 
-        <section class="py-20 bg-white">
-            <div class="container mx-auto px-6">
-                <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-gray-800">A Day in the Life</h2>
-                <div class="max-w-2xl mx-auto relative">
-                    <div id="schedule-list">
-                        </div>
-                </div>
+        <section class="section dark"><div class="wrap">
+            <div class="intro"><h2>The people we hope they become</h2></div>
+            <div class="three">
+                <div><h3>Compassionate</h3><p>Education should be available to all, without forced cost, and should form selfless and compassionate people.</p></div>
+                <div><h3>Dutiful</h3><p>Education must give a deep sense of duty towards elders, family and society at large.</p></div>
+                <div><h3>Fair to every being</h3><p>True education forms a character that sees every living being with equal vision.</p></div>
             </div>
-        </section>
+        </div></section>
+
+        <section class="marigold section"><div class="wrap close">
+            <div class="intro" style="margin:0"><h2>Could your child thrive here?</h2></div>
+            <div class="btns"><a class="btn" href="/admissions.html#enquiry">Ask about admission</a><a class="btn line" href="/donate.html">Support our seva</a></div>
+        </div></section>
     </main>
 
-    <footer class="bg-gray-900 text-white pt-16 pb-8 border-t-4 border-amber-500">
-        <div class="container mx-auto px-6 grid md:grid-cols-3 gap-12 border-b border-gray-800 pb-10">
+    <footer class="foot"><div class="wrap">
+        <div class="cols">
             <div>
-                <div class="flex items-center space-x-3 mb-6">
-                    <img src="/images/logo.png" class="h-10 w-10 rounded-full bg-white p-0.5">
-                    <h3 class="text-amber-400 font-bold text-xl font-serif tracking-wide">BVG Murbad</h3>
-                </div>
-                <p id="f-addr" class="text-gray-400 text-sm leading-relaxed mb-6"></p>
-                <div class="flex space-x-4">
-                    <a id="f-fb" href="#" aria-label="Facebook" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" /></svg></a>
-                    <a id="f-ig" href="#" aria-label="Instagram" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></svg></a>
-                    <a id="f-yt" href="#" aria-label="YouTube" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" /><path d="m10 15 5-3-5-3z" /></svg></a>
+                <a class="brand" href="/"><img src="/images/logo.png" alt="">BVG Murbad</a>
+                <p data-text="global.footer_address">Bhaktivedanta Vidyabhavan Gurukul, Sakurli Village, Mhasa, Murbad, Maharashtra - 421401</p>
+                <div class="social">
+                    <a data-href="global.facebook_link" href="https://www.facebook.com/share/1Ys7H3f4t6/" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" /></svg></a>
+                    <a data-href="global.instagram_link" href="https://www.instagram.com/bvgmurbad" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></svg></a>
+                    <a data-href="global.youtube_link" href="https://youtube.com/@bhaktivedantavidyabhavan-i9q" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" /><path d="m10 15 5-3-5-3z" /></svg></a>
                 </div>
             </div>
             <div>
-                <h3 class="text-white font-bold text-lg mb-6 font-serif">Quick Links</h3>
-                <div class="grid grid-cols-2 gap-4 text-sm text-gray-400">
-                    <a href="/" class="hover:text-amber-400 transition">Home</a>
-                    <a href="/about.html" class="hover:text-amber-400 transition">Our Story</a>
-                    <a href="/academics.html" class="hover:text-amber-400 transition">Curriculum</a>
-                    <a href="/projects.html" class="hover:text-amber-400 transition">Projects & Seva</a>
-                    <a href="/admissions.html" class="hover:text-amber-400 transition">Admissions</a>
-                    <a href="/donate.html" class="hover:text-amber-400 transition">Support Us</a>
-                </div>
+                <h2>Explore</h2>
+                <ul>
+                    <li><a href="/">Home</a></li><li><a href="/about.html">Our Story</a></li>
+                    <li><a href="/academics.html">Curriculum</a></li><li><a href="/projects.html">Projects &amp; Seva</a></li>
+                    <li><a href="/admissions.html">Admissions</a></li><li><a href="/donate.html">Donate</a></li>
+                </ul>
             </div>
             <div>
-                <h3 class="text-white font-bold text-lg mb-6 font-serif">Contact Us</h3>
-                <div class="flex items-start space-x-3 text-gray-400 text-sm mb-4">
-                    <i data-lucide="phone" class="w-5 h-5 text-teal-500 mt-0.5"></i>
-                    <p id="f-phone"></p>
-                </div>
+                <h2>Contact Us</h2>
+                <p data-text="global.contact_phone">+91 9920071703 / +91 9284274077</p>
+                <a href="/admissions.html#visit">Map and directions</a>
             </div>
         </div>
-        <p class="text-center text-gray-500 text-xs mt-8">&copy; 2026 Bhaktivedanta Vidyabhavan Gurukula. All Rights Reserved.</p>
-        <p class="text-center text-gray-500 text-xs mt-2">Website by Harsh Sharma</p>
-    </footer>
-
-    <script>
-        // Mobile Menu Logic
-        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
-            const nav = document.getElementById('mobile-nav');
-            nav.classList.toggle('hidden');
-            nav.classList.toggle('flex');
-        });
-
-        // Fetch Data
-        fetch('/_data/content.json')
-            .then(res => res.json())
-            .then(data => {
-                // Academics Data
-                document.getElementById('spirit-text').innerText = data.academics.spiritual_text;
-                document.getElementById('modern-text').innerText = data.academics.academic_text;
-                document.getElementById('skills-text').innerText = data.academics.skills_text;
-                
-                const sched = document.getElementById('schedule-list');
-                sched.innerHTML = '';
-                data.academics.daily_schedule.forEach(item => {
-                    sched.innerHTML += `
-                        <div class="timeline-item">
-                            <div class="timeline-line"></div>
-                            <div class="timeline-dot"></div>
-                            <h4 class="text-xl font-bold text-teal-800 mb-1">${item.time}</h4>
-                            <p class="text-gray-700 font-medium">${item.activity}</p>
-                        </div>
-                    `;
-                });
-
-                // Footer Data
-                document.getElementById('f-addr').innerText = data.global.footer_address;
-                document.getElementById('f-phone').innerText = data.global.contact_phone;
-                document.getElementById('f-fb').href = data.global.facebook_link;
-                document.getElementById('f-ig').href = data.global.instagram_link;
-                document.getElementById('f-yt').href = data.global.youtube_link;
-                
-                lucide.createIcons();
-            })
-            .catch(err => console.error("Error loading JSON:", err));
-    </script>
+        <p class="end">&copy; 2026 Bhaktivedanta Vidyabhavan Gurukula. All Rights Reserved.<br>Website by Harsh Sharma</p>
+    </div></footer>
 </body>
 </html>
