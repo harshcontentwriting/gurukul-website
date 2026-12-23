@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -17,197 +17,80 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Smiling Gurukula students with folded hands">
     <meta name="twitter:card" content="summary_large_image">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700&display=swap" rel="stylesheet">
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <style>
-        body { font-family: 'Inter', sans-serif; background-color: #fdfaf6; color: #374151; }
-        h1, h2, h3, h4 { font-family: 'Lora', serif; }
-    </style>
+    <meta name="theme-color" content="#ffe3c8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Eczar:wght@500;600&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script src="/assets/site.js" defer></script>
 </head>
-<body class="antialiased">
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top"><div class="wrap">
+        <a class="brand" href="/"><img src="/images/logo.png" alt="">BVG Murbad</a>
+        <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav class="nav" id="nav">
+            <a href="/">Home</a>
+            <a href="/about.html">About Us</a>
+            <a href="/academics.html">Academics</a>
+            <a href="/projects.html">Projects</a>
+            <a href="/admissions.html">Admissions</a>
+            <a class="give" href="/donate.html" aria-current="page">Donate</a>
+        </nav>
+    </div><div class="trail" aria-hidden="true"><i></i></div></header>
 
-    <header class="bg-white/95 backdrop-blur-lg sticky top-0 z-50 shadow-sm border-b border-gray-100">
-        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <div class="flex items-center space-x-3">
-                <img src="/images/logo.png" alt="BVG Logo" class="h-10 w-10 md:h-12 md:w-12 rounded-full border border-teal-100">
-                <a href="/" class="text-lg md:text-xl font-bold text-gray-800 tracking-tight font-serif">BVG Murbad</a>
+    <main id="main">
+        <section class="hero">
+            <div class="words">
+                <h1>Support our seva</h1>
+                <p class="lead">Your gifts provide free education, care for our cows, and feed our students every day.</p>
             </div>
-            <nav class="hidden md:flex items-center space-x-6 lg:space-x-8 text-sm font-semibold text-gray-700">
-                <a href="/" class="hover:text-teal-600 transition">Home</a>
-                <a href="/about.html" class="hover:text-teal-600 transition">About Us</a>
-                <a href="/academics.html" class="hover:text-teal-600 transition">Academics</a>
-                <a href="/projects.html" class="hover:text-teal-600 transition">Projects</a>
-                <a href="/admissions.html" class="hover:text-teal-600 transition">Admissions</a>
-                <a href="/donate.html" class="bg-amber-500 text-white py-2 px-5 rounded-full shadow-md">Donate</a>
-            </nav>
-            <button id="mobile-menu-btn" class="md:hidden text-gray-700 hover:text-teal-600"><i data-lucide="menu"></i></button>
-        </div>
-        <div id="mobile-nav" class="hidden bg-white border-t md:hidden flex-col p-4 space-y-4 font-medium text-gray-700 shadow-lg absolute w-full left-0">
-            <a href="/" class="hover:text-teal-600 block">Home</a>
-            <a href="/about.html" class="hover:text-teal-600 block">About Us</a>
-            <a href="/academics.html" class="hover:text-teal-600 block">Academics</a>
-            <a href="/projects.html" class="hover:text-teal-600 block">Projects</a>
-            <a href="/admissions.html" class="hover:text-teal-600 block">Admissions</a>
-            <a href="/donate.html" class="text-amber-600 font-bold block">Donate</a>
-        </div>
-    </header>
+            <figure class="photo"><img src="/images/img-20241215-wa0013.jpg" alt="A student cooking rotis on a wood fire" fetchpriority="high"></figure>
+        </section>
 
-    <main class="py-20">
-        <div class="container mx-auto px-6 max-w-5xl">
-            <div class="text-center mb-16">
-                <h1 class="text-4xl md:text-5xl font-bold mb-4 font-serif text-gray-900">Support Our Seva</h1>
-                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Your generous contributions enable us to provide free education, maintain our Gaushala, and nurture the next generation of devotees.</p>
-            </div>
+        <section class="section"><div class="wrap two">
+            <div><h2 style="margin-bottom:1.5rem">What your gift does</h2><ul class="rows" data-list="seva"></ul></div>
+            <div class="bank"><h2>Bank transfer</h2><dl>
+                <div><dt>Account Holder Name</dt><dd><span>BHAKTIVEDANTA VIDYABHAVAN GURUKUL TRUST</span></dd></div>
+                <div><dt>Account Number</dt><dd><span>926020031825758</span><button type="button" class="btn" data-copy="926020031825758" aria-label="Copy account number">Copy</button></dd></div>
+                <div><dt>IFSC Code</dt><dd><span>UTIB0005056</span><button type="button" class="btn" data-copy="UTIB0005056" aria-label="Copy IFSC code">Copy</button></dd></div>
+                <div><dt>MICR Code</dt><dd><span>400211232</span></dd></div>
+            </dl></div>
+        </div></section>
 
-            <div class="grid lg:grid-cols-2 gap-12">
-                <div class="space-y-6">
-                    <h2 class="text-2xl font-bold text-teal-800 mb-6 font-serif">Ways to Contribute</h2>
-                    <div id="seva-options" class="space-y-4">
-                        </div>
-                </div>
-
-                <div class="space-y-8">
-                    <div class="bg-white p-8 rounded-3xl shadow-lg border-t-4 border-teal-600">
-                        <div class="flex items-center mb-4 text-teal-800">
-                            <i data-lucide="building-2" class="w-6 h-6 mr-3"></i>
-                            <h2 class="text-xl font-bold font-serif">Bank Transfer</h2>
-                        </div>
-                        <dl class="bg-teal-50 p-6 rounded-xl border border-teal-100 space-y-4">
-                            <div>
-                                <dt class="text-teal-700 text-sm">Account Holder Name</dt>
-                                <dd class="font-bold text-teal-900 text-lg break-words select-all">BHAKTIVEDANTA VIDYABHAVAN GURUKUL TRUST</dd>
-                            </div>
-                            <div>
-                                <dt class="text-teal-700 text-sm">Account Number</dt>
-                                <dd class="flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:justify-between">
-                                    <span class="font-bold text-teal-900 text-lg select-all">926020031825758</span>
-                                    <button type="button" data-copy="926020031825758" aria-label="Copy account number" class="shrink-0 w-24 py-2 rounded-full bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold transition">Copy</button>
-                                </dd>
-                            </div>
-                            <div>
-                                <dt class="text-teal-700 text-sm">IFSC Code</dt>
-                                <dd class="flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:justify-between">
-                                    <span class="font-bold text-teal-900 text-lg select-all">UTIB0005056</span>
-                                    <button type="button" data-copy="UTIB0005056" aria-label="Copy IFSC code" class="shrink-0 w-24 py-2 rounded-full bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold transition">Copy</button>
-                                </dd>
-                            </div>
-                            <div>
-                                <dt class="text-teal-700 text-sm">MICR Code</dt>
-                                <dd class="font-bold text-teal-900 text-lg break-words select-all">400211232</dd>
-                            </div>
-                        </dl>
-                    </div>
-                </div>
-            </div>
-        </div>
+        <div class="sunset" aria-hidden="true"><i></i><svg viewBox="0 0 1200 200" preserveAspectRatio="none"><path class="far" d="M0 120 L90 96 L150 40 L262 36 L318 92 L420 112 L520 70 L560 28 L640 26 L690 74 L800 108 L910 84 L968 48 L1080 46 L1140 90 L1200 104 V201 H0Z"/><path class="near" d="M0 160 Q150 118 320 150 T640 146 T940 152 T1200 138 V201 H0Z"/></svg></div>
+        <section class="night"><div class="wrap close">
+            <div class="intro" style="margin:0"><h2>Thank you</h2><p class="lead">Whatever you give becomes meals, books and care for the children who live here.</p></div>
+            <div class="btns"><a class="btn gold" href="/projects.html">See our projects</a></div>
+        </div></section>
     </main>
 
-    <footer class="bg-gray-900 text-white pt-16 pb-8 border-t-4 border-amber-500">
-        <div class="container mx-auto px-6 grid md:grid-cols-3 gap-12 border-b border-gray-800 pb-10">
+    <footer class="foot"><div class="wrap">
+        <div class="cols">
             <div>
-                <div class="flex items-center space-x-3 mb-6">
-                    <img src="/images/logo.png" class="h-10 w-10 rounded-full bg-white p-0.5">
-                    <h3 class="text-amber-400 font-bold text-xl font-serif tracking-wide">BVG Murbad</h3>
-                </div>
-                <p id="f-addr" class="text-gray-400 text-sm leading-relaxed mb-6"></p>
-                <div class="flex space-x-4">
-                    <a id="f-fb" href="#" aria-label="Facebook" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" /></svg></a>
-                    <a id="f-ig" href="#" aria-label="Instagram" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></svg></a>
-                    <a id="f-yt" href="#" aria-label="YouTube" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-teal-600 hover:text-white transition"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" /><path d="m10 15 5-3-5-3z" /></svg></a>
+                <a class="brand" href="/"><img src="/images/logo.png" alt="">BVG Murbad</a>
+                <p data-text="global.footer_address">Bhaktivedanta Vidyabhavan Gurukul, Sakurli Village, Mhasa, Murbad, Maharashtra - 421401</p>
+                <div class="social">
+                    <a data-href="global.facebook_link" href="https://www.facebook.com/share/1Ys7H3f4t6/" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" /></svg></a>
+                    <a data-href="global.instagram_link" href="https://www.instagram.com/bvgmurbad" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></svg></a>
+                    <a data-href="global.youtube_link" href="https://youtube.com/@bhaktivedantavidyabhavan-i9q" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" /><path d="m10 15 5-3-5-3z" /></svg></a>
                 </div>
             </div>
             <div>
-                <h3 class="text-white font-bold text-lg mb-6 font-serif">Quick Links</h3>
-                <div class="grid grid-cols-2 gap-4 text-sm text-gray-400">
-                    <a href="/" class="hover:text-amber-400 transition">Home</a>
-                    <a href="/about.html" class="hover:text-amber-400 transition">Our Story</a>
-                    <a href="/academics.html" class="hover:text-amber-400 transition">Curriculum</a>
-                    <a href="/projects.html" class="hover:text-amber-400 transition">Projects & Seva</a>
-                    <a href="/admissions.html" class="hover:text-amber-400 transition">Admissions</a>
-                    <a href="/donate.html" class="hover:text-amber-400 transition">Support Us</a>
-                </div>
+                <h2>Explore</h2>
+                <ul>
+                    <li><a href="/">Home</a></li><li><a href="/about.html">Our Story</a></li>
+                    <li><a href="/academics.html">Curriculum</a></li><li><a href="/projects.html">Projects &amp; Seva</a></li>
+                    <li><a href="/admissions.html">Admissions</a></li><li><a href="/donate.html">Donate</a></li>
+                </ul>
             </div>
             <div>
-                <h3 class="text-white font-bold text-lg mb-6 font-serif">Contact Us</h3>
-                <div class="flex items-start space-x-3 text-gray-400 text-sm mb-4">
-                    <i data-lucide="phone" class="w-5 h-5 text-teal-500 mt-0.5"></i>
-                    <p id="f-phone"></p>
-                </div>
+                <h2>Contact Us</h2>
+                <p data-text="global.contact_phone">+91 9920071703 / +91 9284274077</p>
+                <a href="/admissions.html#visit">Map and directions</a>
             </div>
         </div>
-        <p class="text-center text-gray-500 text-xs mt-8">&copy; 2026 Bhaktivedanta Vidyabhavan Gurukula. All Rights Reserved.</p>
-        <p class="text-center text-gray-500 text-xs mt-2">Website by Harsh Sharma</p>
-    </footer>
-
-    <script>
-        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
-            const nav = document.getElementById('mobile-nav');
-            nav.classList.toggle('hidden');
-            nav.classList.toggle('flex');
-        });
-
-        // Copy buttons for the bank details
-        async function copyText(text) {
-            try {
-                await navigator.clipboard.writeText(text);
-                return true;
-            } catch (e) {
-                // Fallback for older browsers and in-app browsers
-                const field = document.createElement('textarea');
-                field.value = text;
-                field.readOnly = true;
-                field.style.position = 'fixed';
-                field.style.opacity = '0';
-                document.body.appendChild(field);
-                field.select();
-                let copied = false;
-                try { copied = document.execCommand('copy'); } catch (err) {}
-                field.remove();
-                return copied;
-            }
-        }
-        document.querySelectorAll('[data-copy]').forEach(button => {
-            const label = button.getAttribute('aria-label');
-            let timer;
-            button.addEventListener('click', async () => {
-                const message = await copyText(button.dataset.copy) ? 'Copied' : 'Not copied';
-                button.textContent = message;
-                button.setAttribute('aria-label', message);
-                clearTimeout(timer);
-                timer = setTimeout(() => {
-                    button.textContent = 'Copy';
-                    button.setAttribute('aria-label', label);
-                }, 2000);
-            });
-        });
-
-        fetch('/_data/content.json').then(res => res.json()).then(data => {
-            const sevaContainer = document.getElementById('seva-options');
-            data.donate.seva_options.forEach(seva => {
-                sevaContainer.innerHTML += `
-                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:border-amber-300 transition duration-300">
-                        <div class="flex items-start">
-                            <div class="bg-amber-100 p-2 rounded-lg mr-4 mt-1">
-                                <i data-lucide="heart-handshake" class="w-5 h-5 text-amber-600"></i>
-                            </div>
-                            <div>
-                                <h3 class="font-bold text-lg text-gray-900 mb-1">${seva.title}</h3>
-                                <p class="text-gray-600 text-sm">${seva.desc}</p>
-                            </div>
-                        </div>
-                    </div>
-                `;
-            });
-
-            // Footer
-            document.getElementById('f-addr').innerText = data.global.footer_address;
-            document.getElementById('f-phone').innerText = data.global.contact_phone;
-            document.getElementById('f-fb').href = data.global.facebook_link;
-            document.getElementById('f-ig').href = data.global.instagram_link;
-            document.getElementById('f-yt').href = data.global.youtube_link;
-            lucide.createIcons();
-        });
-    </script>
+        <p class="end">&copy; 2026 Bhaktivedanta Vidyabhavan Gurukula. All Rights Reserved.<br>Website by Harsh Sharma</p>
+    </div></footer>
 </body>
 </html>
