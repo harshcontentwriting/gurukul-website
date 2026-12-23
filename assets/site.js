@@ -142,11 +142,27 @@
     $('.sumtext').textContent = `gives prasadam to every student for ${{ 1: 'a day', 7: 'a week' }[days] || days + ' days'}.`;
   }));
 
+  // The small sun under the menu follows how far down the page you are
+  const trail = $('.trail');
+  if (trail) {
+    const move = () => trail.style.setProperty('--read', Math.min(1, scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight)));
+    addEventListener('scroll', move, { passive: true });
+    move();
+  }
+
+  // Lines of light draw themselves as they come into view
+  if (!calm) {
+    const light = new IntersectionObserver(entries => entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.remove('wait'); light.unobserve(e.target); }
+    }), { rootMargin: '0px 0px -15%' });
+    document.querySelectorAll('.thread').forEach(t => { t.classList.add('wait'); light.observe(t); });
+  }
+
   // Story chapters: mark the one being read
   const chapters = [...document.querySelectorAll('.chapters a')];
   if (chapters.length) {
     const watch = new IntersectionObserver(entries => entries.forEach(e => {
-      if (e.isIntersecting) chapters.forEach(a => a.classList.toggle('on', a.hash === '#' + e.target.id));
+      chapters.find(a => a.hash === '#' + e.target.id).classList.toggle('on', e.isIntersecting);
     }), { rootMargin: '-35% 0px -60%' });
     chapters.forEach(a => watch.observe($(a.hash)));
   }
