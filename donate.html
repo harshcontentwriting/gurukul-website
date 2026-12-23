@@ -67,11 +67,17 @@
                             </div>
                             <div>
                                 <dt class="text-teal-700 text-sm">Account Number</dt>
-                                <dd class="font-bold text-teal-900 text-lg break-words select-all">926020031825758</dd>
+                                <dd class="flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:justify-between">
+                                    <span class="font-bold text-teal-900 text-lg select-all">926020031825758</span>
+                                    <button type="button" data-copy="926020031825758" aria-label="Copy account number" class="shrink-0 w-24 py-2 rounded-full bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold transition">Copy</button>
+                                </dd>
                             </div>
                             <div>
                                 <dt class="text-teal-700 text-sm">IFSC Code</dt>
-                                <dd class="font-bold text-teal-900 text-lg break-words select-all">UTIB0005056</dd>
+                                <dd class="flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:justify-between">
+                                    <span class="font-bold text-teal-900 text-lg select-all">UTIB0005056</span>
+                                    <button type="button" data-copy="UTIB0005056" aria-label="Copy IFSC code" class="shrink-0 w-24 py-2 rounded-full bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold transition">Copy</button>
+                                </dd>
                             </div>
                             <div>
                                 <dt class="text-teal-700 text-sm">MICR Code</dt>
@@ -126,6 +132,41 @@
             const nav = document.getElementById('mobile-nav');
             nav.classList.toggle('hidden');
             nav.classList.toggle('flex');
+        });
+
+        // Copy buttons for the bank details
+        async function copyText(text) {
+            try {
+                await navigator.clipboard.writeText(text);
+                return true;
+            } catch (e) {
+                // Fallback for older browsers and in-app browsers
+                const field = document.createElement('textarea');
+                field.value = text;
+                field.readOnly = true;
+                field.style.position = 'fixed';
+                field.style.opacity = '0';
+                document.body.appendChild(field);
+                field.select();
+                let copied = false;
+                try { copied = document.execCommand('copy'); } catch (err) {}
+                field.remove();
+                return copied;
+            }
+        }
+        document.querySelectorAll('[data-copy]').forEach(button => {
+            const label = button.getAttribute('aria-label');
+            let timer;
+            button.addEventListener('click', async () => {
+                const message = await copyText(button.dataset.copy) ? 'Copied' : 'Not copied';
+                button.textContent = message;
+                button.setAttribute('aria-label', message);
+                clearTimeout(timer);
+                timer = setTimeout(() => {
+                    button.textContent = 'Copy';
+                    button.setAttribute('aria-label', label);
+                }, 2000);
+            });
         });
 
         fetch('/_data/content.json').then(res => res.json()).then(data => {
