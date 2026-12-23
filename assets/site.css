@@ -236,9 +236,10 @@ cite { display: block; margin-top: 1rem; font: 600 1.1rem var(--body); }
 .foot .brand { color: #fff; margin-bottom: 1rem; }
 .foot h2 { font-size: 1.3rem; color: var(--marigold); margin-bottom: .75rem; }
 .foot a { text-decoration: none; }
-.foot li a, .foot p + a { display: inline-block; padding-block: .3rem; }
+.foot li a { display: inline-block; padding-block: .3rem; }
 .foot a:hover { text-decoration: underline; }
 .foot ul { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1rem; }
+.foot ul.talk { display: block; }
 .foot .social { display: flex; gap: .75rem; margin-top: 1.25rem; }
 .foot .social a { width: 2.75rem; height: 2.75rem; padding: 0; display: grid; place-items: center; border: 1px solid #8a5a5f; border-radius: 50%; }
 .foot .social a:hover { background: var(--saffron); border-color: var(--saffron); }
