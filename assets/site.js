@@ -1,9 +1,7 @@
-// Shared by every page. Text and photos come from /_data/content.json, which the /admin screen edits.
+// Shared by every page. build.mjs writes the text and photos from _data/content.json into the pages.
 (() => {
   const $ = (s, root = document) => root.querySelector(s);
-  const get = (data, path) => path.split('.').reduce((o, k) => (o == null ? o : o[k]), data);
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
-  const photo = (src, alt) => `<figure><img src="${esc(src)}" alt="${esc(alt)}" loading="lazy"></figure>`;
 
   // Phone menu
   const menu = $('.menu'), nav = $('.nav');
@@ -90,33 +88,10 @@
     draw(first);
   }
 
-  const lists = {
-    times: d => d.academics.daily_schedule.map(i => `<li><b>${esc(i.time)}</b><span>${esc(i.activity)}</span></li>`).join(''),
-    team: d => d.about.team_members.map(m => {
-      const initials = m.name.replace(/^(HG|HH|Bhakt)\s+/, '').split(' ').slice(0, 2).map(w => w[0]).join('');
-      return `<li>${m.photo ? `<img class="face" src="${esc(m.photo)}" alt="${esc(m.name)}" loading="lazy">` : `<span class="face initials" aria-hidden="true">${esc(initials)}</span>`}
-        <div><h3>${esc(m.name)}</h3><p class="soft">${esc(m.description)}</p></div></li>`;
-    }).join(''),
-    projects: d => d.projects.projects.map(p => {
-      const title = p.title.replace(/^\d+\.\s*/, '');
-      return `<li>${photo(p.image, title)}<h3>${esc(title)}</h3><p class="soft">${esc(p.description)}</p><a class="more" href="/donate.html" aria-label="Support ${esc(title)}">Support this seva</a></li>`;
-    }).join(''),
-    steps: d => d.admissions.steps.map(s => `<li><h3>${esc(s.title)}</h3><p class="soft">${esc(s.text)}</p></li>`).join(''),
-    faqs: d => d.admissions.faqs.map(f => `<div><h3>${esc(f.q)}</h3><p class="soft">${esc(f.a)}</p></div>`).join(''),
-    seva: d => d.donate.seva_options.map(s => `<li><h3>${esc(s.title)}</h3><p class="soft">${esc(s.desc)}</p></li>`).join('')
-  };
-
-  fetch('/_data/content.json').then(r => r.json()).then(data => {
-    const fill = (attr, use) => document.querySelectorAll(`[${attr}]`).forEach(el => {
-      const value = get(data, el.getAttribute(attr));
-      if (value) use(el, value);
-    });
-    fill('data-text', (el, v) => { el.textContent = v; });
-    fill('data-src', (el, v) => { if (el.getAttribute('src') !== v) el.src = v; });
-    fill('data-href', (el, v) => { el.href = v; });
-    document.querySelectorAll('[data-list]').forEach(el => { el.innerHTML = lists[el.dataset.list](data); });
-    if ($('.day')) startDay($('.day'), data.academics.daily_schedule);
-  }).catch(err => console.error('Could not load the page content:', err));
+  const day = $('.day');
+  if (day) fetch('/_data/content.json').then(r => r.json())
+    .then(data => startDay(day, data.academics.daily_schedule))
+    .catch(err => console.error('Could not load the day at the Gurukula:', err));
 
   // Shiksha, sadhana, seva: one panel at a time
   const tabs = [...document.querySelectorAll('[role="tab"]')];
