@@ -40,7 +40,7 @@
     </div></header>
 
     <main id="main">
-        <section class="hero tall">
+        <section class="hero">
             <div class="words">
                 <h1 data-text="homepage.hero_headline">Nurturing Devotees. Building Community.</h1>
                 <p class="lead" data-text="homepage.hero_subheadline">Reviving the sacred tradition of Daiva Varṇāśrama Dharma under the guidance of our spiritual masters.</p>
@@ -49,45 +49,49 @@
             <figure class="photo"><img src="/images/img-20241207-wa0025.jpg" data-src="homepage.hero_image" alt="Smiling students in saffron shirts with folded hands beside a stream" fetchpriority="high" style="object-position:45% 80%"></figure>
         </section>
 
-        <section class="section"><div class="wrap">
-            <div class="intro"><h2>Learn, worship, serve</h2>
-                <p class="lead soft">Three words shape life at our Gurukula. Tuition is free, and donors make that possible.</p></div>
-            <div class="three">
-                <div><figure><img src="/images/img-20250719-wa0029.jpg" alt="Students reading on a wooden platform in a tree" loading="lazy" style="object-position:50% 60%"></figure>
-                    <span class="deva" lang="sa">शिक्षा</span><h3>Shiksha, learning</h3><p class="soft">Vedic scriptures taught alongside the modern MSBOS/NIOS curriculum.</p></div>
-                <div><figure><img src="/images/whatsapp-image-2025-06-15-at-12.30.39-pm.jpeg" alt="Students standing together with folded hands" loading="lazy" style="object-position:45% 50%"></figure>
-                    <span class="deva" lang="sa">साधना</span><h3>Sadhana, daily practice</h3><p class="soft">Arati, chanting and shlokas, every morning and evening.</p></div>
-                <div><figure><img src="/images/img-20250315-wa0008.jpg" alt="Students working in a freshly ploughed red field" loading="lazy"></figure>
-                    <span class="deva" lang="sa">सेवा</span><h3>Seva, service</h3><p class="soft">Cow care and organic farming, for self-reliance and reverence for nature.</p></div>
+        <section class="day" id="day" aria-label="One day at the Gurukula">
+            <div class="wrap dayhead"><h2>Move the sun. See our day.</h2><p class="soft">Drag it across the sky, from before dawn to the evening lamps.</p></div>
+            <div class="sky">
+                <div class="stars"></div>
+                <span class="sun"></span>
+                <svg class="hills" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true"><path class="far" d="M0 120 L90 96 L150 40 L262 36 L318 92 L420 112 L520 70 L560 28 L640 26 L690 74 L800 108 L910 84 L968 48 L1080 46 L1140 90 L1200 104 V200 H0Z"/><path class="near" d="M0 160 Q150 118 320 150 T640 146 T940 152 T1200 138 V201 H0Z"/></svg>
             </div>
+            <div class="ground"><div class="wrap">
+                <div class="dayphotos"></div>
+                <div class="daytext" aria-live="polite"><p class="clock"></p><h3></h3><p class="note"></p></div>
+                <div class="daycontrol">
+                    <button type="button" class="btn line" data-step="-1">Earlier</button>
+                    <input type="range" aria-label="Time of day">
+                    <button type="button" class="btn line" data-step="1">Later</button>
+                </div>
+            </div></div>
+        </section>
+
+        <section class="section"><div class="wrap pillars">
+            <div class="words3" role="tablist" aria-label="What shapes life here">
+                <button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="true"><span lang="sa">शिक्षा</span>Learning</button>
+                <button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><span lang="sa">साधना</span>Daily practice</button>
+                <button type="button" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1"><span lang="sa">सेवा</span>Service</button>
+            </div>
+            <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1"><figure><img src="/images/img-20250719-wa0029.jpg" alt="Students reading on a wooden platform in a tree" loading="lazy" style="object-position:50% 66%"></figure><div><h2>Some lessons happen up a tree</h2><p>Scripture and Sanskrit shlokas sit beside maths, science and spoken English. Students prepare for recognised State Board and Open School exams.</p><a class="more" href="/academics.html">See what students learn</a></div></div>
+            <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden><figure><img src="/images/whatsapp-image-2025-06-15-at-12.30.39-pm.jpeg" alt="Students and teachers standing with folded hands" loading="lazy"></figure><div><h2>Every day starts and ends with prayer</h2><p>Arati, chanting and scripture give the day its rhythm. Children learn to be calm, to pay attention and to be grateful.</p><a class="more" href="/about.html">Read our story</a></div></div>
+            <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden><figure><img src="/images/img-20250315-wa0008.jpg" alt="Students working in a freshly ploughed red field" loading="lazy" style="object-position:50% 70%"></figure><div><h2>They know where food comes from</h2><p>Students sow, weed, cook and care for the cows. They learn that serving others is a strength.</p><a class="more" href="/projects.html">See what we are building</a></div></div>
         </div></section>
 
-        <div class="day" id="day">
-            <div class="open"><h2>One day at the Gurukula</h2><p class="lead">Follow our students from the dark before sunrise to the evening lamps.</p></div>
-            <div data-list="day"></div>
-        </div>
-
-        <section class="section white"><div class="wrap pair">
-            <figure><img src="/images/prabhupada.jpeg" alt="Srila Prabhupada smiling" loading="lazy"></figure>
-            <div class="text">
-                <blockquote>“The Gurukula is the most important part of our society.”<cite>Srila Prabhupada</cite></blockquote>
-                <p class="soft" data-text="about.full_story">Here in Sakurli, a village in Murbad, we are reviving this tradition by giving students a place to grow in harmony with nature and Krishna. Our mission is to raise young people who can lead society with character, competence and compassion.</p>
-                <a class="more" href="/about.html">Read our story</a>
-            </div>
-        </div></section>
-
-        <section class="section leaf"><div class="wrap pair flip">
+        <section class="section leaf give"><div class="wrap pair flip">
             <figure><img src="/images/img-20241215-wa0005.jpg" alt="Two smiling students cutting vegetables for the kitchen" loading="lazy"></figure>
             <div class="text">
-                <h2>₹501 gives prasadam to every student for a day</h2>
-                <p class="lead">Education here is offered freely. We rely on the voluntary support of our donors.</p>
-                <a class="btn gold" href="/donate.html">Give a day of prasadam</a>
+                <h2>How many days will you feed them?</h2>
+                <div class="days" role="group" aria-label="Number of days"><button type="button" data-days="1" aria-pressed="true">1 day</button><button type="button" data-days="3" aria-pressed="false">3 days</button><button type="button" data-days="7" aria-pressed="false">1 week</button><button type="button" data-days="30" aria-pressed="false">30 days</button></div>
+                <p class="lead" aria-live="polite"><b class="sum">₹501</b> <span class="sumtext">gives prasadam to every student for a day.</span></p>
+                <p>We charge no tuition fees. Donors keep the kitchen fire burning.</p>
+                <a class="btn gold" href="/donate.html">Donate</a>
             </div>
         </div></section>
 
         <section class="marigold section"><div class="wrap close">
-            <div class="intro" style="margin:0"><h2>Come and see if this is right for your child</h2><p class="lead">Every new student begins with a 7-day trial.</p></div>
-            <div class="btns"><a class="btn" href="/admissions.html#enquiry">Ask about admission</a><a class="btn line" href="/donate.html">Support our seva</a></div>
+            <div class="intro" style="margin:0"><h2>Could your child belong here?</h2><p class="lead">Every new student starts with a 7-day trial, so your family can be sure.</p></div>
+            <div class="btns"><a class="btn" href="/admissions.html#enquiry">Ask about admission</a></div>
         </div></section>
     </main>
 

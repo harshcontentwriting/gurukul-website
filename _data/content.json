@@ -14,22 +14,22 @@
   "about": {
     "title": "Our Sacred Mission",
     "subtitle": "Founded on the principles of Simple Living and High Thinking.",
-    "full_story": "Here in Sakurli, a village in Murbad, we are reviving this tradition by giving students a place to grow in harmony with nature and Krishna. Our mission is to raise young people who can lead society with character, competence and compassion.",
+    "full_story": "We are reviving the Gurukula tradition by giving students a place to grow in harmony with nature and Krishna. Our mission is to raise young people who can lead society with character, competence and compassion.",
     "team_members": [
       {
         "name": "HG Sarvabhuta Devi Dasi",
         "photo": "",
-        "description": "Principal of BVG Murbad. With an MSc in Environment Science and BEd, she brings 15+ years of teaching experience and a background in corporate management."
+        "description": "Principal. She has taught for more than 15 years and holds an MSc in Environment Science and a BEd in Science and Maths from Mumbai University. Before teaching, she managed clean development programmes at a home automation company. She now looks after the education and wellbeing of every student."
       },
       {
         "name": "HG Rasanath Das",
         "photo": "/images/rasanath-das.jpg",
-        "description": "Administrator & Spiritual Teacher. A Physics graduate with a PG in Finance, he serves in investment banking while managing the Gurukula’s administration."
+        "description": "Administrator and spiritual teacher. A Physics graduate with a postgraduate degree in finance, he works in investment banking and looks after the running of the Gurukula. He teaches the students Bhagavad-gita and Srila Prabhupada's books."
       },
       {
         "name": "Bhakt Prasad Barakade",
         "photo": "/images/img-20250720-wa0003.jpg",
-        "description": "Full-time teacher for Marathi and Hindi. A district-level wrestler pursuing a degree in Sanskrit, he oversees the physical fitness and traditional Indian games."
+        "description": "Full-time teacher of Marathi and Hindi for 5th to 8th standard. He comes from Satara, is studying for a degree in Sanskrit, and has wrestled at district level. He also looks after the students' fitness and traditional Indian games."
       },
       {
         "name": "Bhakt Harsh Sharma",
@@ -40,53 +40,54 @@
   },
   "lineage": {
     "prabhupada": "Srila Prabhupada established the Gurukula system to create a healthy society. He wanted students to learn both spiritual science and material skills in a protected environment, learning how to live in harmony with Krishna's creation.",
-    "maharaj": "HH Bhakti Raghava Swami Maharaj has dedicated his life to the Daiva Varṇāśrama mission, establishing rural communities focused on agrarian self-sufficiency and cow protection.",
-    "das_prabhu": "HG Gadadhar Das Prabhu provides direct education and mentorship, guiding students in their daily sadhana, scriptural study, and practical character development."
+    "maharaj": "Maharaj has dedicated his life to the Daiva Varṇāśrama mission, establishing rural communities focused on agrarian self-sufficiency and cow protection.",
+    "das_prabhu": "He provides direct education and mentorship, guiding students in their daily sadhana, scriptural study, and practical character development."
   },
   "academics": {
     "spiritual_text": "Daily Sadhana includes Mangala Arati, Tulasi Puja, Chanting, and Shloka memorization with meanings. We study Bhagavad-gita As It Is, Srimad Bhagavatam, and Ramayana.",
-    "academic_text": "We follow the State Board Curriculum (MSBOS/NIOS) with regular assessments, spoken English development, and guided reading sessions in our library.",
+    "academic_text": "Students follow the Maharashtra State Board for Open Schooling (MSBOS) from 5th to 8th standard, and the National Institute of Open Schooling (NIOS) for 10th standard. There are regular assessments, spoken English practice and guided reading, so they are ready for higher studies.",
     "skills_text": "Students engage in Gauseva, organic farming, traditional Indian games like Kho-Kho and Kabaddi, yoga, and leadership training.",
     "daily_schedule": [
       {
         "time": "4:30 AM",
         "activity": "Wake Up & Morning Duties",
-        "note": "The day begins before the sun."
+        "note": "The sky is still dark when the first lamps go on and the morning work begins.",
+        "image": "/images/img-20241215-wa0013.jpg"
       },
       {
         "time": "5:00 AM",
         "activity": "Mangal Arati & Japa Meditation",
-        "note": "Mangala arati, Tulasi puja, chanting, and shlokas learnt with their meanings.",
+        "note": "Mangala arati and Tulasi puja, then quiet chanting. Students learn shlokas by heart, along with what they mean.",
         "image": "/images/img-20250315-wa0014.jpg"
       },
       {
         "time": "7:30 AM",
         "activity": "Srimad Bhagavatam Class",
-        "note": "Students sit together to hear and discuss scripture.",
+        "note": "Everyone sits close to hear the Srimad Bhagavatam, one of the great books of devotion.",
         "image": "/images/1000075158.jpg"
       },
       {
         "time": "9:00 AM",
         "activity": "Academic Studies (MSBOS/NIOS)",
-        "note": "State Board and Open School lessons, spoken English and guided reading.",
+        "note": "School lessons, spoken English and guided reading. On good days the classroom is a mat in the open air.",
         "image": "/images/whatsapp-image-2025-06-15-at-12.30.41-pm.jpeg"
       },
       {
         "time": "1:00 PM",
         "activity": "Prasadam (Lunch)",
-        "note": "Everyone sits down on the floor and eats together.",
+        "note": "Students serve one another, then sit in rows on the floor and eat together.",
         "image": "/images/whatsapp-image-2025-06-15-at-12.30.43-pm.jpeg"
       },
       {
         "time": "3:00 PM",
         "activity": "Practical Skills (Farming, Cow Care)",
-        "note": "Looking after the cows, sowing, weeding and working the soil.",
+        "note": "Out to the cows and the fields: sowing, weeding and working the soil by hand.",
         "image": "/images/1000093290.jpg"
       },
       {
         "time": "6:00 PM",
         "activity": "Gaura Arati & Evening Study",
-        "note": "Evening worship, followed by study.",
+        "note": "The lamps are lit again for Gaura arati. Singing first, then study.",
         "image": "/images/img-20241207-wa0027.jpg"
       }
     ]
@@ -95,37 +96,37 @@
     "projects": [
       {
         "title": "1. Gaushala Development",
-        "description": "Safe, all-weather shelter to provide our cows with a safe, comfortable home, essential for Gau Seva.",
+        "description": "Our cows already live here, but the rainy season is hard on them. We want to build a gaushala that keeps them comfortable in any weather, with fans for the heat, warm lights for winter, soft mats, a fodder store and a large water tank.",
         "image": "/images/whatsapp-image-2025-06-15-at-12.30.38-pm-2-.jpeg"
       },
       {
         "title": "2. Empowering Our Teachers",
-        "description": "Providing humble, dignified living spaces for our dedicated teachers with basic amenities.",
+        "description": "Our teachers live by three words: shiksha, sadhana and seva. We want to give them simple, clean rooms with a bed or mat, a table, a cupboard and an attached bathroom, so they can stay and serve for years.",
         "image": "/images/img-20250317-wa0004.jpg"
       },
       {
         "title": "3. Yagyashala Construction",
-        "description": "A sacred space essential for our students' sadhana to learn and perform Vedic yagya ceremonies.",
+        "description": "A student's spiritual learning is not complete without the science of yagya. We need a dedicated place for daily rituals, with the vessels and materials for students to learn to perform yagya themselves.",
         "image": "/images/1000093333.jpg"
       },
       {
         "title": "4. Guest Rooms",
-        "description": "Simple, clean accommodation for visiting devotees, parents, and scholars.",
+        "description": "Devotees, parents and scholars often come to share their time and skills with our students. A few simple rooms would let us host them properly.",
         "image": "/images/img-20250315-wa0009.jpg"
       },
       {
         "title": "5. Temple Hall",
-        "description": "A dedicated and inspiring space for our beloved Deities, daily worship, and large gatherings.",
+        "description": "A temple is the centre of a spiritual community. We plan a simple, beautiful hall that will be the heart of the Gurukula, for daily darshan, kirtan, festivals and classes.",
         "image": "/images/img-20250315-wa0014.jpg"
       },
       {
         "title": "6. Vegetable Farms",
-        "description": "Developing our surrounding land to grow organic vegetables and grains, promoting self-sufficiency.",
+        "description": "Farming is part of what we teach. Dedicated vegetable farms would teach students self-reliance and bring fresh, organic food to the Gurukula kitchen.",
         "image": "/images/img-20250315-wa0008.jpg"
       },
       {
         "title": "7. Student Library",
-        "description": "Creating a peaceful space for students to study, research, and gain access to essential texts.",
+        "description": "We need a quiet room filled with Srila Prabhupada's books, school textbooks and good reading, where students can study and explore on their own.",
         "image": "/images/whatsapp-image-2025-06-15-at-12.30.41-pm.jpeg"
       }
     ]
