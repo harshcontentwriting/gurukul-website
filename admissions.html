@@ -4,6 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admissions | BVG Murbad</title>
+    <meta name="description" content="Who can join, how admission works and how to send us an enquiry. We do not charge mandatory tuition fees.">
+    <link rel="canonical" href="https://bvgmurbad.org/admissions.html">
+    <link rel="icon" href="/images/logo.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="BVG Murbad">
+    <meta property="og:title" content="Admissions | BVG Murbad">
+    <meta property="og:description" content="Who can join, how admission works and how to send us an enquiry. We do not charge mandatory tuition fees.">
+    <meta property="og:url" content="https://bvgmurbad.org/admissions.html">
+    <meta property="og:image" content="https://bvgmurbad.org/images/share-preview.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Smiling Gurukula students with folded hands">
+    <meta name="twitter:card" content="summary_large_image">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
@@ -69,6 +82,25 @@
                     </div>
                 </div>
             </div>
+            <section id="enquiry" class="mt-16 bg-white p-6 md:p-10 rounded-3xl shadow-xl border-t-8 border-teal-600 scroll-mt-28">
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2">Send an Admission Enquiry</h2>
+                <p class="text-gray-600 mb-8">Fill this in and tap the button. WhatsApp opens with your message ready to send to us.</p>
+                <form id="enquiry-form" class="grid md:grid-cols-2 gap-6">
+                    <label class="block text-sm font-semibold text-gray-700 space-y-2"><span>Your name</span><input name="parent" required maxlength="80" autocomplete="name" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-base text-gray-900 bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"></label>
+                    <label class="block text-sm font-semibold text-gray-700 space-y-2"><span>Your town or city</span><input name="city" required maxlength="80" autocomplete="address-level2" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-base text-gray-900 bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"></label>
+                    <label class="block text-sm font-semibold text-gray-700 space-y-2"><span>Child's age</span><input name="age" type="number" inputmode="numeric" min="4" max="20" required class="w-full border border-gray-300 rounded-lg px-4 py-3 text-base text-gray-900 bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"></label>
+                    <label class="block text-sm font-semibold text-gray-700 space-y-2"><span>Last class completed</span><input name="std" required maxlength="40" placeholder="For example, 5th Standard" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-base text-gray-900 bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"></label>
+                    <label class="block text-sm font-semibold text-gray-700 space-y-2 md:col-span-2"><span>Your question (optional)</span><textarea name="question" rows="3" maxlength="600" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-base text-gray-900 bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"></textarea></label>
+                    <button type="submit" class="md:col-span-2 bg-green-700 hover:bg-green-800 text-white font-bold py-4 px-6 rounded-xl transition shadow-md">Continue on WhatsApp</button>
+                </form>
+            </section>
+
+            <section id="visit" class="mt-16 scroll-mt-28">
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2">Find Us</h2>
+                <p class="text-gray-600 mb-6">Sakurli Village, Mhasa, Murbad, Maharashtra 421401. Please call before you visit.</p>
+                <iframe title="Map of Sakurli village, Murbad" src="https://www.google.com/maps?q=Sakurli%2C%20Murbad%2C%20Maharashtra%20421401&z=13&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="w-full h-80 rounded-3xl shadow-lg border-0 bg-gray-200"></iframe>
+                <a href="https://www.google.com/maps/search/?api=1&query=Bhaktivedanta%20Vidyabhavan%20Gurukul%20Sakurli%20Murbad%20Maharashtra%20421401" target="_blank" rel="noopener" class="inline-block mt-4 font-bold text-teal-700 hover:text-teal-900">Open in Google Maps</a>
+            </section>
         </div>
     </main>
 
@@ -114,6 +146,16 @@
             const nav = document.getElementById('mobile-nav');
             nav.classList.toggle('hidden');
             nav.classList.toggle('flex');
+        });
+
+        document.getElementById('enquiry-form').addEventListener('submit', event => {
+            event.preventDefault();
+            const f = new FormData(event.target);
+            const lines = ['Hare Krishna! I would like to ask about admission.', '',
+                'Name: ' + f.get('parent'), 'Town or city: ' + f.get('city'),
+                "Child's age: " + f.get('age'), 'Last class completed: ' + f.get('std')];
+            if (f.get('question').trim()) lines.push('Question: ' + f.get('question').trim());
+            window.location.href = 'https://wa.me/919920071703?text=' + encodeURIComponent(lines.join('\n'));
         });
 
         fetch('/_data/content.json').then(res => res.json()).then(data => {
