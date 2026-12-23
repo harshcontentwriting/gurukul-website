@@ -10,6 +10,7 @@ const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '
 
 const lists = {
   times: () => data.academics.daily_schedule.map(i => `<li><b>${esc(i.time)}</b><span>${esc(i.activity)}</span></li>`),
+  day: () => data.academics.daily_schedule.map(i => `<li><b>${esc(i.time)}: ${esc(i.activity)}</b> ${esc(i.note)}</li>`),
   team: () => data.about.team_members.map(m => {
     const initials = m.name.replace(/^(HG|HH|Bhakt)\s+/, '').split(' ').slice(0, 2).map(w => w[0]).join('');
     const face = m.photo
@@ -58,7 +59,7 @@ function schoolFacts() {
         logo: `${SITE}/images/logo.png`,
         image: `${SITE}/images/share-preview.jpg`,
         telephone: g.contact_phone.split('/').map(s => s.trim()),
-        address: { '@type': 'PostalAddress', streetAddress: 'Sakurli Village, Mhasa', addressLocality: 'Murbad', addressRegion: 'Maharashtra', postalCode: '421401', addressCountry: 'IN' },
+        address: { '@type': 'PostalAddress', streetAddress: g.footer_address, addressCountry: 'IN' },
         hasMap: 'https://www.google.com/maps?cid=13828572181146239415',
         sameAs: [g.facebook_link, g.instagram_link, g.youtube_link].filter(Boolean)
       }
