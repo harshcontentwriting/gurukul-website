@@ -79,6 +79,15 @@ ol, ul { list-style: none; }
   .hero .words { z-index: 1; width: min(36vw, 31rem); padding-right: 0; padding-block: 4rem 6rem; box-sizing: content-box; padding-left: max(var(--pad), calc((100vw - 78rem) / 2 + var(--pad))); }
 }
 
+/* The painting: softer fades keep the teacher and children under the tree in view */
+.hero .painting img { object-position: 0 45%; -webkit-mask-image: linear-gradient(#000 74%, transparent); mask-image: linear-gradient(#000 74%, transparent); }
+@media (max-width: 899px) { .hero .painting { aspect-ratio: 1.03; } .hero .painting img { object-position: 0 100%; } }
+@media (min-width: 900px) {
+  .hero .painting { left: max(45%, calc(100% - 62rem)); }
+  .hero .words:has(+ .painting) { width: min(calc(43vw - max(var(--pad), (100vw - 78rem) / 2 + var(--pad))), 31rem); }
+  .hero .painting img { -webkit-mask-image: linear-gradient(to right, transparent, #000 9%), linear-gradient(#000 74%, transparent); mask-image: linear-gradient(to right, transparent, #000 9%), linear-gradient(#000 74%, transparent); }
+}
+
 /* A line of light that leads from one part to the next */
 .thread { display: block; width: min(100%, 78rem); height: clamp(5rem, 11vw, 9rem); margin-inline: auto; padding-inline: var(--pad); overflow: visible; }
 .thread path { fill: none; stroke: #f0a040; stroke-width: 3; stroke-linecap: round; vector-effect: non-scaling-stroke; }
@@ -250,6 +259,10 @@ cite { display: block; margin-top: 1rem; font: 600 1.1rem var(--body); }
 .night { background: var(--night); color: #fff; padding-block: 1.5rem var(--gap); }
 .close { display: grid; gap: 1.75rem; }
 @media (min-width: 900px) { .close { grid-template-columns: 1fr auto; align-items: center; } }
+.close .ask { display: grid; gap: 1.25rem; justify-items: start; }
+.close .faces { aspect-ratio: 3 / 2; overflow: hidden; }
+.close .faces img { object-position: 45% 80%; }
+@media (min-width: 900px) { .close.withfaces { grid-template-columns: 1fr 1fr; gap: 4.5rem; } }
 .foot { background: linear-gradient(var(--night), #170a1c); color: #ecd9d2; padding-block: 2.5rem 2rem; font-size: 1.05rem; }
 .foot .cols { display: grid; gap: 2.5rem; }
 @media (min-width: 820px) { .foot .cols { grid-template-columns: 5fr 4fr 4fr; } }
