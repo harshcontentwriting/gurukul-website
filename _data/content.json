@@ -45,8 +45,8 @@
   },
   "academics": {
     "spiritual_text": "Daily Sadhana includes Mangala Arati, Tulasi Puja, Chanting, and Shloka memorization with meanings. We study Bhagavad-gita As It Is, Srimad Bhagavatam, and Ramayana.",
-    "academic_text": "Students follow the Maharashtra State Board for Open Schooling (MSBOS) from 5th to 8th standard, and the National Institute of Open Schooling (NIOS) for 10th standard. There are regular assessments, spoken English practice and guided reading, so they are ready for higher studies.",
-    "skills_text": "Students engage in Gauseva, organic farming, traditional Indian games like Kho-Kho and Kabaddi, yoga, and leadership training.",
+    "academic_text": "Maths, science and languages sit alongside spoken English practice and guided reading, so students are ready for higher studies.",
+    "skills_text": "Students cook, farm and care for the cows. Along the way they learn cleanliness, organic growing, teamwork and respect for every animal. Yoga and games such as Kho-Kho and Kabaddi keep them fit.",
     "daily_schedule": [
       {
         "time": "4:30 AM",
@@ -68,7 +68,7 @@
       },
       {
         "time": "9:00 AM",
-        "activity": "Academic Studies (MSBOS/NIOS)",
+        "activity": "Academic Studies",
         "note": "School lessons, spoken English and guided reading. On good days the classroom is a mat in the open air.",
         "image": "/images/whatsapp-image-2025-06-15-at-12.30.41-pm.jpeg"
       },
@@ -133,6 +133,10 @@
   },
   "admissions": {
     "faqs": [
+      {
+        "q": "Which school board do students follow?",
+        "a": "Students in 6th to 8th standard are enrolled at Sahyadri School in Naravali, under the Maharashtra State Board. Students complete 10th standard through the National Institute of Open Schooling (NIOS)."
+      },
       {
         "q": "What is the age requirement for admission?",
         "a": "We currently accept students who have completed their 5th Standard (typically around 10-11 years old and above)."
