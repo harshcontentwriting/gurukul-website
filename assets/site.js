@@ -137,7 +137,11 @@
   const chapters = [...document.querySelectorAll('.chapters a')];
   if (chapters.length) {
     const watch = new IntersectionObserver(entries => entries.forEach(e => {
-      chapters.find(a => a.hash === '#' + e.target.id).classList.toggle('on', e.isIntersecting);
+      const link = chapters.find(a => a.hash === '#' + e.target.id);
+      link.classList.toggle('on', e.isIntersecting);
+      // On a phone the row is wider than the screen, so bring the current chapter into view
+      const row = link.closest('.chapters');
+      if (e.isIntersecting) row.scrollTo({ left: link.offsetLeft - (row.clientWidth - link.offsetWidth) / 2, behavior: calm ? 'auto' : 'smooth' });
     }), { rootMargin: '-35% 0px -60%' });
     chapters.forEach(a => watch.observe($(a.hash)));
   }
