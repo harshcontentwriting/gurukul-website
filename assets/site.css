@@ -186,6 +186,18 @@ ol, ul { list-style: none; }
 .story blockquote { font-size: clamp(1.5rem, 2.8vw, 2.1rem); }
 .story .pair { align-items: start; }
 @media (min-width: 820px) { .story .pair figure { position: sticky; top: 9.5rem; } }
+/* The train chapter: the hills pass by behind two families at their windows */
+.train { display: block; width: 100%; height: 100%; }
+@media (prefers-reduced-motion: no-preference) {
+  .train .hills { animation: pass 60s linear infinite; --by: -800px; }
+  .train .poles { animation: pass 7s linear infinite; --by: -400px; }
+  .train .sleepers { animation: pass .9s linear infinite; --by: -80px; }
+  .train .coach { animation: sway 1.4s ease-in-out infinite alternate; }
+  .train .wheel { animation: roll 1.2s linear infinite; }
+}
+@keyframes pass { to { transform: translateX(var(--by)); } }
+@keyframes sway { to { transform: translateY(2px); } }
+@keyframes roll { to { transform: rotate(-360deg); } }
 .strip { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x proximity; padding-inline: max(var(--pad), calc((100vw - 78rem) / 2 + var(--pad))); padding-bottom: 1rem; }
 .strip li { flex: 0 0 min(72vw, 20rem); scroll-snap-align: center; }
 .strip figure { aspect-ratio: 4 / 5; overflow: hidden; }
